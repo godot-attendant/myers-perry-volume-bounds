@@ -1,6 +1,6 @@
 {
-  "utc_started": "2026-12-12T16:10:05.423232+00:00",
-  "utc_finished": "2026-12-12T16:42:58.980352+00:00",
+  "utc_started": "2026-12-12T16:23:53.110199+00:00",
+  "utc_finished": "2026-12-12T16:56:46.136532+00:00",
   "input_sha256": {
     "MP/Basic.lean": "4d635c9fdcf9e735806e7000e282b09a6809859a3324c3645cfd4ac50fd76cb0",
     "MP/Threshold.lean": "115e798e9278344e3984a6a102ee3c5ff1187ba157bf89dd70bb43b3effee8e3",
@@ -40,7 +40,7 @@
     "MP/Floor.lean": "f6cf71d38d841939faef6aaecbcbfb6c29bf7ace2612959dc130cf25c4ea56f5",
     "MP.lean": "c5754dbaf9ca4a1343c614d722d5d4a5666c0273691363cbfd5269134d566828",
     "Audit.lean": "88446753bd50051d481fd5a83b3e089921eaad3ddbb1edc2ca2616056385d9ce",
-    "scripts/verify.py": "00b23f4745a9b4a3600fd06054a2f3145ffa150d578ff50cddd48127c17ffacf",
+    "scripts/verify.py": "ba4219bb87be628d685f034ece3d271693cc3f96af4e00c6ed6d0113713a3d66",
     "lake-manifest.json": "cbe6709d79a5bcce1472499dc6b5eef4f209b3479fdbf4c323f2588fbe21ba3c",
     "lakefile.toml": "ce34e11ad164ff6ed07edf82533750d8817d0fb7e60a83cb23b20ae3630b50d6",
     "lean-toolchain": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
@@ -68,223 +68,223 @@
       "module": "MP/Basic.lean",
       "sha256": "4d635c9fdcf9e735806e7000e282b09a6809859a3324c3645cfd4ac50fd76cb0",
       "exit": 0,
-      "seconds": 74.861
+      "seconds": 23.161
     },
     {
       "module": "MP/Threshold.lean",
       "sha256": "115e798e9278344e3984a6a102ee3c5ff1187ba157bf89dd70bb43b3effee8e3",
       "exit": 0,
-      "seconds": 22.263
+      "seconds": 23.825
     },
     {
       "module": "MP/Witness.lean",
       "sha256": "3b70da0cbd41bca310af5eb961ceb05bb0a209f2fb85919212b4f0a4ecf38732",
       "exit": 0,
-      "seconds": 25.723
+      "seconds": 24.367
     },
     {
       "module": "MP/Classification.lean",
       "sha256": "0d90affc6523307fa12db1f88ca0eaf8a6bb195d79ad5e5ad9a60c7d431ad54c",
       "exit": 0,
-      "seconds": 23.21
+      "seconds": 23.802
     },
     {
       "module": "MP/Horizon.lean",
       "sha256": "d957bae2728d5faa7af36fe003b04da529ac95cdc5f7574c3173cefb4060d528",
       "exit": 0,
-      "seconds": 21.944
+      "seconds": 22.61
     },
     {
       "module": "MP/Deform.lean",
       "sha256": "29dc74efc14ff86de7f35dc33fac9e667c63910f09d14f122076b7aef792693e",
       "exit": 0,
-      "seconds": 25.437
+      "seconds": 22.936
     },
     {
       "module": "MP/Isentrope.lean",
       "sha256": "04fc7b9ad3b9f9e9574bcdfad101e6afec45211d295477c955356a69a096c8c2",
       "exit": 0,
-      "seconds": 22.819
+      "seconds": 23.399
     },
     {
       "module": "MP/Volume.lean",
       "sha256": "ea489c74d91bd90d0de32ef78adc819c21b1aeabc84c68520e8fceefe0e4ae57",
       "exit": 0,
-      "seconds": 23.805
+      "seconds": 22.643
     },
     {
       "module": "MP/Means.lean",
       "sha256": "070700bdc7b66cde9fc5a6bbe522bf6e9faaeb199b9fb191d34f5871339d0738",
       "exit": 0,
-      "seconds": 26.985
+      "seconds": 22.695
     },
     {
       "module": "MP/Distribution.lean",
       "sha256": "123056840e6808a915af8d6d9f6b87b7bdae18f83ede05c5aa271d878fa24217",
       "exit": 0,
-      "seconds": 25.276
+      "seconds": 24.105
     },
     {
       "module": "MP/Boundary.lean",
       "sha256": "df4d5cd7e1597e6ec6cb37a5d66b45f68fe525f57c3a3661e292165f4b0e5a09",
       "exit": 0,
-      "seconds": 26.261
+      "seconds": 24.55
     },
     {
       "module": "MP/Phase.lean",
       "sha256": "fcb2909d0b910e71c0d9ac0878550accf882643e6d40900cee3b3b1a239424cc",
       "exit": 0,
-      "seconds": 21.326
+      "seconds": 22.553
     },
     {
       "module": "MP/Dimension.lean",
       "sha256": "c1b6e0f770f3aae9204053c755f2278510062c2076445ebc64378d2fd64b92db",
       "exit": 0,
-      "seconds": 36.29
+      "seconds": 23.518
     },
     {
       "module": "MP/Entropy.lean",
       "sha256": "ee7bd446a013ca5a45d290da4b5a38662c0b5000386cc57b906f284e21359e90",
       "exit": 0,
-      "seconds": 25.426
+      "seconds": 19.628
     },
     {
       "module": "MP/Ray.lean",
       "sha256": "2cdf0d8cb6513510b77299a0794e61ec3d84d16e05060fc3a2bd1c9f0fa0e175",
       "exit": 0,
-      "seconds": 23.723
+      "seconds": 23.883
     },
     {
       "module": "MP/Reentry.lean",
       "sha256": "a6624fc6a58407095d3b063ffb523ea251f4cc1588eec97fa56e888798904c95",
       "exit": 0,
-      "seconds": 22.489
+      "seconds": 21.062
     },
     {
       "module": "MP/Result.lean",
       "sha256": "583f4c962e29f5205f95e02ea6e8fea61e2b28fe93cd169f18ed6ede43fb78e6",
       "exit": 0,
-      "seconds": 25.86
+      "seconds": 21.963
     },
     {
       "module": "MP/Six.lean",
       "sha256": "cc031b0d1ec742971ca6cc768fcf3dfe5119c2c1349960cb39888ce8c01d5ee0",
       "exit": 0,
-      "seconds": 26.145
+      "seconds": 22.798
     },
     {
       "module": "MP/Ratio.lean",
       "sha256": "4bf36e1ad6627554bf5478df86f8a1922d963c612c25d05d42fdf552f88e6c56",
       "exit": 0,
-      "seconds": 28.811
+      "seconds": 25.691
     },
     {
       "module": "MP/Twins.lean",
       "sha256": "ce52d12c041b386b87207b76df128da80825d059824418cab506792e0b0fb265",
       "exit": 0,
-      "seconds": 26.535
+      "seconds": 26.384
     },
     {
       "module": "MP/Triple.lean",
       "sha256": "87a4ab94cafed5c5da43c4a1e66ee1bb5d5efab9cfc638c7dc8d009548f0100c",
       "exit": 0,
-      "seconds": 25.217
+      "seconds": 22.016
     },
     {
       "module": "MP/UnitSlice.lean",
       "sha256": "049b5e1b714d9b2d35307bdb07bdc5f6b3ee6f184768d28943834ed490bfd28c",
       "exit": 0,
-      "seconds": 23.484
+      "seconds": 19.712
     },
     {
       "module": "MP/Redistribute.lean",
       "sha256": "e6d007070caf0bfc39ee9e0729608d2db3b6d350cec817f1ea7d401a0dd2237e",
       "exit": 0,
-      "seconds": 23.763
+      "seconds": 19.115
     },
     {
       "module": "MP/Strict.lean",
       "sha256": "67625d2683f93060ecab1e35edd5aaa029831595203694d57c411da70cfd4dd9",
       "exit": 0,
-      "seconds": 24.06
+      "seconds": 19.846
     },
     {
       "module": "MP/Angular.lean",
       "sha256": "ca70cc177a3c2589901054d798f2a7a694ade472d3084bec2491253ca73d5934",
       "exit": 0,
-      "seconds": 23.612
+      "seconds": 21.174
     },
     {
       "module": "MP/Conserved.lean",
       "sha256": "3a56c68f4565269bf0ab9e1a40cb078286201ba77a76e44c6b7ff160e519439e",
       "exit": 0,
-      "seconds": 24.103
+      "seconds": 19.868
     },
     {
       "module": "MP/Signs.lean",
       "sha256": "fa45c31f441762e75a57f2aba454c3e1e1caa5cc54c4c5ae8b83eddd9f495e6a",
       "exit": 0,
-      "seconds": 21.365
+      "seconds": 59.443
     },
     {
       "module": "MP/Charges.lean",
       "sha256": "6008ad94f0ebce2e9e0b71363bacca186f2ca57c3e6909eddb549a4a34dd70e7",
       "exit": 0,
-      "seconds": 19.937
+      "seconds": 47.507
     },
     {
       "module": "MP/Physical.lean",
       "sha256": "60fac57635496cd147cf0c57e89cfade158a58e1ec9e479098b92ecd51f9049c",
       "exit": 0,
-      "seconds": 20.895
+      "seconds": 25.224
     },
     {
       "module": "MP/Range.lean",
       "sha256": "46292de2dfd334e05eb371773a174d5267c1cd786fa8413f8b7dc5b44d268af3",
       "exit": 0,
-      "seconds": 23.607
+      "seconds": 27.892
     },
     {
       "module": "MP/Inverse.lean",
       "sha256": "a1d399c9221f731b549593a0c8a25d37a997c4a044dfa00a46cfda21a4002efe",
       "exit": 0,
-      "seconds": 20.006
+      "seconds": 21.11
     },
     {
       "module": "MP/Interval.lean",
       "sha256": "43eaee46367fca0239f91ecd3816c6295864924bf991435f7b824af0c40bd339",
       "exit": 0,
-      "seconds": 21.311
+      "seconds": 23.229
     },
     {
       "module": "MP/Endpoints.lean",
       "sha256": "5fafd734ba94f8357079621056c4c4d8426e12ff8d3525aa61e8e9e556696a8f",
       "exit": 0,
-      "seconds": 23.097
+      "seconds": 23.553
     },
     {
       "module": "MP/Balance.lean",
       "sha256": "179e93388a4a9f8c97c065a3c54c0118df6eb01faffe65e9e1674235a9424905",
       "exit": 0,
-      "seconds": 23.624
+      "seconds": 23.957
     },
     {
       "module": "MP/Limit.lean",
       "sha256": "de39182e5c0e35e9b8b5c9b12de3a850fd0bb9483f6c6735817ba094613f6326",
       "exit": 0,
-      "seconds": 28.052
+      "seconds": 189.357
     },
     {
       "module": "MP/Floor.lean",
       "sha256": "f6cf71d38d841939faef6aaecbcbfb6c29bf7ace2612959dc130cf25c4ea56f5",
       "exit": 0,
-      "seconds": 22.993
+      "seconds": 24.423
     },
     {
       "module": "MP.lean",
       "sha256": "c5754dbaf9ca4a1343c614d722d5d4a5666c0273691363cbfd5269134d566828",
       "exit": 0,
-      "seconds": 22.224
+      "seconds": 44.274
     }
   ],
   "audit_sha256": "88446753bd50051d481fd5a83b3e089921eaad3ddbb1edc2ca2616056385d9ce",
@@ -298,6 +298,7 @@
     "command": "leanchecker --fresh -v MP",
     "stdout": "replaying MP with --fresh",
     "exit": 0,
-    "seconds": 1000.73
-  }
+    "seconds": 797.232
+  },
+  "statements_sha256": "8fb048cd12817abd9a3eb8f80f444954db5abc5dc3bfbf3105bc9e2e01bfc008"
 }

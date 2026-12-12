@@ -113,9 +113,11 @@ def main():
     parser.add_argument("--jobs", type=int, default=2)
     parser.add_argument("--replay",action="store_true",
                         help="also replay all imports and project constants into an empty Lean kernel")
-    parser.add_argument("--out", type=Path, help="write evidence to this directory")
+    parser.add_argument("--out", type=Path, help="write the evidence pair to a new directory, which must not already exist")
     args=parser.parse_args()
     require(args.jobs > 0, "--jobs must be positive")
+    out = args.out or ROOT/".work"/("evidence-"+datetime.now().strftime("%Y%m%d-%H%M%S-%f"))
+    require(not out.exists(), "Evidence directory already exists. Choose a new --out path.")
     ml = args.mathlib or ROOT/".lake/packages/mathlib"
     lb = args.lean_bin
     if lb is None:
@@ -130,8 +132,6 @@ def main():
             "Dependency trees do not match lake-manifest.json")
     require((ROOT/"lean-toolchain").read_text(encoding="utf-8").strip()=="leanprover/lean4:v"+VERSION,
             "Toolchain file mismatch")
-    out = args.out or ROOT/".work"/("evidence-"+datetime.now().strftime("%Y%m%d-%H%M%S"))
-    out.mkdir(parents=True, exist_ok=True)
     env = dict(os.environ)
     env["LEAN_NUM_THREADS"] = str(args.jobs)
     env["PATH"] = os.pathsep.join([str(lean.parent), env.get("PATH","")])
@@ -161,7 +161,6 @@ def main():
                                 seconds=round(time.monotonic()-start,3)))
             print(f"PASS {rel.as_posix()} ({results[-1]['seconds']:.1f}s)",flush=True)
         audit = cmdout([*flags,AUDIT.name],env=env)
-        (out/"statements-and-axioms.txt").write_text(audit+"\n",encoding="utf-8",newline="\n")
         deps = re.findall(r"'([^']+)' depends on axioms:\s*\[([^\]]*)\]",audit)
         no_deps = re.findall(r"'([^']+)' does not depend on any axioms",audit)
         require(sorted(names)==sorted([n for n,_ in deps]+no_deps),"Incomplete axiom report")
@@ -184,9 +183,16 @@ def main():
                       input_sha256=hashes,
                       lean=version,git_revisions=pins,flags=flags[1:],fresh_project_dir=True,
                       modules=results,audit_sha256=filehash(AUDIT),proof_count=len(names),
-                      axioms=sorted(used),kernel_replay=replay)
-        (out/"verification.json").write_text(json.dumps(report,indent=2,ensure_ascii=False)+"\n",encoding="utf-8",newline="\n")
-    print("All requested checks passed.",flush=True)
+                      axioms=sorted(used),kernel_replay=replay,
+                      statements_sha256=hashlib.sha256((audit+"\n").encode("utf-8")).hexdigest())
+    # Reserve a fresh destination after every requested check has passed.
+    # Write the summary last, so an interrupted write cannot leave a stale summary.
+    out.mkdir(parents=True, exist_ok=False)
+    with (out/"statements-and-axioms.txt").open("x",encoding="utf-8",newline="\n") as f:
+        f.write(audit+"\n")
+    with (out/"verification.json").open("x",encoding="utf-8",newline="\n") as f:
+        f.write(json.dumps(report,indent=2,ensure_ascii=False)+"\n")
+    print("All requested checks passed. Evidence in",out,flush=True)
 
 if __name__ == "__main__":
     main()
