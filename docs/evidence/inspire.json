@@ -1,0 +1,95 @@
+[
+  {
+    "query": "find fulltext \"thermo-volumetric\" and date > 2025",
+    "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22thermo-volumetric%22+and+date+%3E+2025&fields=titles%2Carxiv_eprints&size=75",
+    "total": 1,
+    "matches": [
+      {
+        "title": "On the Classical, Penrose, and Reverse Isoperimetric Inequalities in Black Holes: Insights From AdS to Flat Riemannian Backgrounds",
+        "id": "2609.14108",
+        "recid": "3203107"
+      }
+    ]
+  },
+  {
+    "query": "find title \"isoperimetric\" and date > 2026-09-12",
+    "url": "https://inspirehep.net/api/literature?q=find+title+%22isoperimetric%22+and+date+%3E+2026-09-12&fields=titles%2Carxiv_eprints&size=75",
+    "total": 5,
+    "matches": [
+      {
+        "title": "AdS$_\\mathbf{7}$ black holes with arbitrarily small isoperimetric ratio",
+        "id": "2612.00142",
+        "recid": "3236186"
+      },
+      {
+        "title": "Coordinate isoperimetric mass and a positive mass theorem for distributional scalar curvature",
+        "id": "2610.08615",
+        "recid": "3214030"
+      },
+      {
+        "title": "A geometric–analytic proof of the reverse isoperimetric inequality in Einstein gravity",
+        "id": "2508.13235",
+        "recid": "2962206"
+      },
+      {
+        "title": "Anisotropic Friedel oscillations and isoperimetric transport in two-dimensional free lattice Fermi seas",
+        "id": "2610.04724",
+        "recid": "3211398"
+      },
+      {
+        "title": "Reverse isoperimetry from boundary–completed canonical energy",
+        "id": "2606.28427",
+        "recid": "3174499"
+      }
+    ]
+  },
+  {
+    "query": "find fulltext \"2609.14108\" and date > 2026-09-12",
+    "url": "https://inspirehep.net/api/literature?q=find+fulltext+%222609.14108%22+and+date+%3E+2026-09-12&fields=titles%2Carxiv_eprints&size=75",
+    "total": 1,
+    "matches": [
+      {
+        "title": "AdS$_\\mathbf{7}$ black holes with arbitrarily small isoperimetric ratio",
+        "id": "2612.00142",
+        "recid": "3236186"
+      }
+    ]
+  },
+  {
+    "query": "find title \"Myers-Perry\" and date > 2026-09-12",
+    "url": "https://inspirehep.net/api/literature?q=find+title+%22Myers-Perry%22+and+date+%3E+2026-09-12&fields=titles%2Carxiv_eprints&size=75",
+    "total": 6,
+    "matches": [
+      {
+        "title": "Love numbers for the Myers-Perry geometry",
+        "id": "2611.17261",
+        "recid": "3228240"
+      },
+      {
+        "title": "Separation of gravitational perturbations of Myers--Perry black holes",
+        "id": "2611.21591",
+        "recid": "3230110"
+      },
+      {
+        "title": "Ergoregion Mergers in a New Light: Five-Dimensional Myers-Perry Binaries",
+        "id": "2612.11449",
+        "recid": "3239627"
+      },
+      {
+        "title": "The Maxwell equations on Myers--Perry spacetimes: The Schwarzschild--Tangherlini case",
+        "id": "2612.00023",
+        "recid": "3235894"
+      },
+      {
+        "title": "Separation of gravitational perturbations of singly spinning Myers-Perry black holes",
+        "id": "2610.18956",
+        "recid": "3215028"
+      },
+      {
+        "title": "Price's law for scalar waves on 1+4 dimensional subextremal Myers-Perry spacetimes",
+        "id": "2610.33812",
+        "recid": "3218749"
+      }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-12",
+  "source": "arXiv:2609.14108v1",
+  "note": "Index-specific results at retrieval. Counts overlap across services. Later updates and uncited work are possible.",
+  "services": [
+    {
+      "service": "INSPIRE HEP",
+      "url": "https://inspirehep.net/api/literature?q=refersto%3Arecid%3A3203107&fields=titles,arxiv_eprints",
+      "count": 1,
+      "arxiv": [
+        "2612.00142"
+      ]
+    },
+    {
+      "service": "OpenAlex",
+      "url": "https://api.openalex.org/works?filter=cites:W7213308691&select=id,doi,title",
+      "count": 1,
+      "arxiv": [
+        "2612.00142"
+      ]
+    },
+    {
+      "service": "Semantic Scholar",
+      "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2609.14108?fields=title,citationCount,citations.title,citations.externalIds",
+      "count": 1,
+      "arxiv": [
+        "2612.00142"
+      ]
+    },
+    {
+      "service": "DataCite",
+      "url": "https://api.datacite.org/dois/10.48550/arxiv.2609.14108",
+      "count": 0,
+      "arxiv": []
+    }
+  ]
+}

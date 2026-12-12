@@ -1,0 +1,67 @@
+\startpage{Thermodynamic volume and the outer horizon}\label{sec:volume}
+The physical inputs are the vacuum Myers--Perry family \cite{myers}, the
+standard Kerr--AdS charge formulas \cite{cgkp,dolan,alt} and $S_{\rm BH}=A/4$.
+In flat space put $\Ar=A/\om$, $\Vol=(n+2)V/\om$. In the variables
+of \eqref{eq:variables} the equations are
+\begin{align}
+  \mu&=r^nP,\qquad \Ar=r^{n+1}P,\qquad \Vol=r^{n+2}P B(s), \label{eq:state}\\
+  \tau&=4\pi rT=n-2\sum_i\frac{x_i}{1+x_i}.\label{eq:heat}
+\end{align}
+We require $\tau>0$. The example in Section~\ref{sec:opening}
+has $\tau=3-128/65=67/65$.
+
+\parthead{Why the selected root is outer.}
+Test a larger radius $br$, $b>1$, keeping every $a_i$ fixed. With
+$q_i=x_i/(1+x_i)$, we have
+$(1+x_i/b^2)/(1+x_i)=1-q_i+q_i/b^2$. Concavity of the logarithm gives
+\begin{equation}\label{eq:outer}
+ \log\frac{b^n\prod_i(1+x_i/b^2)}{P}
+ \ \ge\ n\log b-2\sum_i q_i\log b=\tau\log b>0 .
+\end{equation}
+Hence no larger radius solves the same horizon equation. Conversely, any
+nonnegative $x$ satisfying \eqref{eq:heat} with $\tau>0$ is realized at each
+$r>0$ by $a_i=r\sqrt{x_i}$ and $\mu=r^nP$. Signs can be reversed independently.
+
+\parthead{A fixed-charge calculation.}
+Write $p_\Lambda=-\Lambda/(8\pi)$,
+$\lambda=16\pi p_\Lambda/((n+2)m)$ and $t=\lambda R^2$, where $R$ is the
+varying horizon radius. Fix $j_i=2\pi J_i/S_{\rm BH}$, which equals $a_i/r$
+at the flat point. For the finite branch of the Kerr--AdS ratios $z_i=a_i(t)/R(t)$,
+\begin{equation}\label{eq:path}
+ j_i=\frac{(1+t)z_i}{1-tz_i^2},\qquad
+ z_i(t)=\frac{2j_i}{1+t+\sqrt{(1+t)^2+4tj_i^2}},\qquad
+ \frac{1+z_i^2}{1-tz_i^2}=1+j_i z_i .
+\end{equation}
+These identities follow from the charge and area laws in
+\cite[Eqs.~(3.3), (3.6)--(3.7)]{alt}. All denominators stay positive near zero.
+Choose $R$ to keep $\Ar$ fixed, and substitute in the reduced mass formula.
+This gives
+\begin{equation}\label{eq:pathmass}
+ R(t)=r\left[\prod_i\frac{1+j_i^2}{1+j_i z_i(t)}\right]^{1/m},\qquad
+ \mu(t)=\frac{\Ar}{R(t)}
+ \left[1+t+\frac{2t}{m}\sum_i j_i z_i(t)\right].
+\end{equation}
+Thus $S_{\rm BH}$ and each $J_i$ stay fixed. At zero,
+$z_i'=-j_i(1+j_i^2)$, $R'=rs/m$, $\lambda'=1/r^2$ and
+$\mu'=(\Ar/r)B(s)$. Restoring units gives the volume in \eqref{eq:state},
+\begin{equation}\label{eq:derivative}
+ V=\lim_{t\to0}\frac{M(t)-M(0)}{p_\Lambda(t)-p_\Lambda(0)}
+   =\frac{\om}{n+2}\frac{\mu'(0)}{\lambda'(0)}
+   =\frac{\om r^{n+2}}{n+2}P B(s).
+\end{equation}
+The finite branch is smooth near $t=0$. Since $\lambda'(0)>0$,
+the inverse function theorem makes pressure a local coordinate.
+The two-sided extension is only for differentiation. On the AdS side
+the larger-radius test acquires a factor $(1+tb^2)/(1+t)\ge1$.
+Continuity preserves the strict inequality in the temperature factor
+for all sufficiently small $t\ge0$.
+
+\parthead{Choice of pressure.}
+We use the cosmological pressure of the Kerr--AdS continuation, as in
+\cite{mpd,dolan}. Other external deformations of the same flat solution
+can define other work terms \cite{armas}. The geometric volume $Ar/(n+2)$
+alone would omit the angular contribution in \eqref{eq:derivative}.
+\leanline{\leanref{Horizon}{41}{outer_of_heat}\quad
+\leanref{Isentrope}{132}{fixed_charges}\quad
+\leanref{Volume}{89}{thermodynamic_volume}\quad
+\leanref{Volume}{104}{outer_near_flat}}

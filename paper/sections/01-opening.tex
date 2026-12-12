@@ -1,0 +1,66 @@
+\thispagestyle{plain}
+\noindent{\sffamily\small\bfseries\color{pine}BLACK HOLE THERMODYNAMICS}
+\hfill{\sffamily\small\color{calm}Research note\quad / \quad December 2026\quad / \quad v1.0.0}
+\par\vspace{8pt}
+{\color{navy}\noindent\fontsize{25}{28}\selectfont\bfseries
+Sharp mass--volume thresholds for\\[2pt] Myers--Perry black holes\par}
+\vspace{7pt}
+\noindent\href{https://github.com/godot-attendant}{\textbf{godot-attendant}}
+\enspace{\small\color{calm}Publishing account \enspace$\cdot$\enspace AI-assisted preprint, not peer reviewed}
+\par\smallskip
+\noindent\href{\project/tree/v1.0.0}{Versioned source}\quad
+\leanref{Physical}{141}{MP.Physical.classification}\quad
+\projectfile{docs/proof-map.md}{Proof map}
+\par\medskip
+\noindent{\color{hair}\rule{\linewidth}{.6pt}}
+\par\smallskip
+\begingroup\small
+\noindent\textbf{\color{pine}Abstract.}
+For asymptotically flat vacuum Myers--Perry black holes with positive temperature,
+we characterize every attainable thermodynamic volume at fixed ADM mass
+and fixed Euclidean norm of the angular momenta by an algebraic test.
+Allowing the spin components to vary, we obtain sharp thresholds for all
+three orderings of the mass and volume lengths. The volumes form an interval.
+We give the maximum, the criterion for a minimum and the exact regime where
+the angular term alone is the infimum. Fixing the sum of the horizon-scaled
+squared spins gives a different classification, with a finite upper
+cutoff only in even dimensions. Along a fixed spin ratio the two lengths can
+cross twice, and never more. Nonstatic equality and failure each exclude a local affine upper support
+for the fixed-mass entropy. The Lean 4 proofs start from the standard
+black hole charge and horizon formulas and include the zero-pressure derivative.
+\par\endgroup
+\medskip
+\section{A known one-spin benchmark}\label{sec:opening}
+Let $\om$ be the area of the unit $(D-2)$-sphere and take $G=1$.
+For ADM mass $M$, horizon area $A$ and thermodynamic volume $V$, define
+\begin{equation}\label{eq:lengths}
+ \LM=\left(\frac{16\pi M}{(D-2)\om}\right)^{1/(D-3)},\qquad
+ \LV=\left(\frac{(D-1)V}{\om}\right)^{1/(D-1)},\qquad
+ \LA=\left(\frac{A}{\om}\right)^{1/(D-2)} .
+\end{equation}
+Mann, Pourhassan and Dehghani \cite[pp.~11--12]{mpd} ask when
+$\LM\ge\LV\ge\LA$ holds. Immediately after Eq.~(50) in v1
+they report a multi-spin violation and assert the ordering for one nonzero spin.
+Their Eq.~(51) compares the ratios $\LM/\LA$ and $\LV/\LA$.
+The volume is the zero-pressure limit of the derivative of mass at fixed
+entropy and fixed angular momenta. Only the comparison $\LM\ge\LV$ is at issue here.
+
+\highlight{\textbf{\color{navy}Takata's example \cite{takata}.}
+Take $D=6$, outer radius $r=1$, and $(a_1,a_2)=(8,0)$. The equation
+$\rho^3+64\rho=65$ has exactly one positive root, $\rho=1$, and
+$T=67/(260\pi)>0$. Equations (49)--(50) of \cite{mpd} give
+$\LM^3=\LA^4=65$ and $\LV^5=65\cdot17=1105$. Thus
+\[
+ \LM\ge\LV\quad\Longleftrightarrow\quad 65^2\ge17^3,
+ \qquad 4225-4913=-688 .
+\]
+In fact $\LA<\LM<\LV$. Both the Penrose and the reverse isoperimetric
+bounds hold separately.}
+
+Takata \cite{takata} formalized this example, the one-spin threshold and a test for a
+given spin list. Mitty \cite{mitty} also gives the threshold and a different example.
+For a single spin the identity $V=Ar/(D-1)+4\pi J^2/[(D-1)M]$ and the absence of a spin bound
+at fixed $M$ already imply unbounded $V$ for $D\ge6$
+\cite{em,alt}. Here we ask which volumes and signs can be realized by redistributing spin.
+\leanline{\leanref{Result}{29}{MP.physical_counterexample}\quad
+\leanref{Witness}{21}{MP.single_physical}}

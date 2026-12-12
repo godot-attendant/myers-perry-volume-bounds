@@ -1,0 +1,19 @@
+{
+  "method": "Rational arithmetic and exact signs in a quadratic extension",
+  "dimensional_six": {
+    "cases": 1248,
+    "realizable": 346
+  },
+  "boundary": {
+    "excluded_cold": 72,
+    "admissible_perturbations": 144
+  },
+  "intervals": {
+    "rows": 360,
+    "warm_reference_states": 306,
+    "candidate_volumes": 21960
+  },
+  "small_radius": {
+    "odd_dimension_candidates": 54
+  }
+}

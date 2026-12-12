@@ -1,0 +1,821 @@
+{
+  "date_utc": "2026-12-12",
+  "scope": "Selected English queries from the subject search and two additional passes. Related queries could be grouped in one request. The provider may tokenize or shorten them. IDs in the subject search are extracted mentions from returned text and can include references. These IDs are neither a list of read papers nor a count of hits. See literature.md for the papers compared.",
+  "subject_search": [
+    {
+      "id": "gravity",
+      "engine": "web search",
+      "queries": [
+        "site:arxiv.org 2026 \"we conjecture\" bounds black hole inequalities thermodynamics horizon mass photon sphere 2025 analytic proof open problem algebraic",
+        "site:arxiv.org 2026 \"conjecture\" AdS black holes thermodynamic inequalities closed form entropy reverse isoperimetric known cases"
+      ],
+      "matched_arxiv_ids": [
+        "2609.14108",
+        "2606.28427",
+        "2012.02700",
+        "1411.4309",
+        "1012.2888",
+        "1701.05204",
+        "1608.06147",
+        "2006.00665",
+        "1301.5926"
+      ]
+    },
+    {
+      "id": "tvi",
+      "engine": "web search",
+      "queries": [
+        "\"thermo-volumetric inequality\" Myers Perry black hole counterexample proof",
+        "Mann Dehghani 2609.14108 thermo volumetric black holes Penrose bound proof higher dimensions Myers-Perry"
+      ],
+      "matched_arxiv_ids": [
+        "2609.14108",
+        "1401.2586",
+        "1111.1903",
+        "1301.5926"
+      ]
+    },
+    {
+      "id": "tvi2",
+      "engine": "web search",
+      "queries": [
+        "\"thermo-volumetric\" \"Myers-Perry\" violation single spin comment limit",
+        "\"2609.14108\" comment counterexample Myers-Perry isoperimetric theorem \"ultraspinning\"",
+        "\"thermovolumetric\" Myers-Perry Penrose inequality all dimensions black hole 2026"
+      ],
+      "matched_arxiv_ids": [
+        "2609.14108"
+      ]
+    },
+    {
+      "id": "tvi3",
+      "engine": "arXiv full text literature search",
+      "queries": [
+        "Myers-Perry black hole thermo-volumetric inequality Penrose reverse isoperimetric mass volume bound spin counterexample"
+      ],
+      "matched_arxiv_ids": [
+        "2609.14108",
+        "2010.11203"
+      ]
+    },
+    {
+      "id": "tvi4",
+      "engine": "web search",
+      "queries": [
+        "\"thermo-volumetric\" \"Myers\" site:github.com OR site:zenodo.org OR site:inspirehep.net",
+        "\"2609.14108\" site:github.com OR site:zenodo.org",
+        "\"isoperimetric\" \"single-spin\" \"Penrose\" black hole higher dimensional bound counterexample 2026"
+      ],
+      "matched_arxiv_ids": [
+        "2609.17586",
+        "2606.03639"
+      ]
+    },
+    {
+      "id": "tvi5",
+      "engine": "web search",
+      "queries": [
+        "\"Myers-Perry\" \"thermodynamic volume\" bound mass maximum at fixed mass ultraspinning inequality energy Dolan Myers-Perry compressibility 2014",
+        "arXiv Myers Perry thermodynamics volume fixed mass stability black holes thermodynamic inequalities entropy horizon thermodynamic volume maximum"
+      ],
+      "matched_arxiv_ids": [
+        "1012.2888",
+        "1308.5403",
+        "1401.2586",
+        "1206.2015",
+        "1608.06147",
+        "1301.5926",
+        "1004.5550"
+      ]
+    },
+    {
+      "id": "vmax",
+      "engine": "web search",
+      "queries": [
+        "\"thermodynamic volume\" \"fixed mass\" Myers-Perry divergent limit flat space maximum ultraspinning entropy Schwarzschild asymptotically flat",
+        "\"thermodynamic volume\" \"diverges\" ultraspinning Myers Perry \"volume\" isentropic gyration flat momenta"
+      ],
+      "matched_arxiv_ids": []
+    },
+    {
+      "id": "tvi6",
+      "engine": "web search",
+      "queries": [
+        "\"thermo-volumetric\" \"black holes\" -Mann violations Penrose isoperimetric",
+        "\"volumetric\" \"Myers-Perry\" black hole inequality counterexample 2026 after:2026-09-15 mass volume fixed RII PII",
+        "\"thermo-volumetric bound\" rotating black hole 2026 conjecture"
+      ],
+      "matched_arxiv_ids": [
+        "2609.14108",
+        "2511.21017"
+      ]
+    },
+    {
+      "id": "MP1",
+      "engine": "web search",
+      "queries": [
+        "site:arxiv.org Myers Perry black holes properties even dimensions event horizon equation existence one spin unbounded temperature Emparan Myers instability ultraspinning",
+        "site:arxiv.org thermodynamic volume MP horizon radius generators general isentropic compressibility Myers Perry Dolan entropy"
+      ],
+      "matched_arxiv_ids": [
+        "hep-th/0308056",
+        "1208.0981",
+        "1308.5403",
+        "1009.6118",
+        "1206.2015",
+        "1006.1904",
+        "1510.02804",
+        "1702.01755",
+        "0912.2352"
+      ]
+    },
+    {
+      "id": "ultra",
+      "engine": "web search",
+      "queries": [
+        "Myers Perry black holes thermodynamic Hessian entropy ultraspinning surface general spins condition 1 - sum J temperature negative modes Dolan arxiv",
+        "site:arxiv.org \"ultraspinning surface\" thermodynamic Hessian \"Myers-Perry\" multiple spins eigenvalues necessary condition"
+      ],
+      "matched_arxiv_ids": [
+        "1106.4554",
+        "1006.1904",
+        "1403.1507",
+        "0903.3256",
+        "1312.6810"
+      ]
+    },
+    {
+      "id": "mpd",
+      "engine": "web search",
+      "queries": [
+        "\"Myers-Perry\" thermodynamic stability flat Dolan moment of inertia eigenvalues all dimensions heat capacity ultraspinning flat Weinhold metric"
+      ],
+      "matched_arxiv_ids": [
+        "1312.6810",
+        "1702.01755"
+      ]
+    },
+    {
+      "id": "ultra2",
+      "engine": "web search",
+      "queries": [
+        "Myers-Perry entropy reduced Hessian h_ij alpha_i matrix ultraspinning arbitrary angular momenta Emparan Monteiro Santos Dias formula 2010 arxiv"
+      ],
+      "matched_arxiv_ids": [
+        "1006.1904",
+        "1106.4554",
+        "1308.1543",
+        "0907.2248",
+        "1104.0376"
+      ]
+    },
+    {
+      "id": "inst1",
+      "engine": "web search",
+      "queries": [
+        "\"ultraspinning\" \"Myers-Perry\" thermodynamic volume Penrose inequality surface mass Hessian entropy stability arbitrary rotations inequality 2026 \"thermo-volumetric\"",
+        "\"entropy Hessian\" \"Myers-Perry\" multiple spin non concavity tangent plane entropy fixed mass ultraspinning arbitrary angular momenta"
+      ],
+      "matched_arxiv_ids": []
+    },
+    {
+      "id": "inst2",
+      "engine": "web search",
+      "queries": [
+        "\"Penrose\" \"reverse isoperimetric\" \"Myers-Perry\" thermodynamic volume violation singly rotating bound counterexample black holes December 2026",
+        "\"thermo volumetric\" \"black hole\" inequality ADM \"Mann\" December mass spin ratio thermal stability"
+      ],
+      "matched_arxiv_ids": [
+        "2609.14108"
+      ]
+    },
+    {
+      "id": "mean",
+      "engine": "web search",
+      "queries": [
+        "sharp bound product geometric mean fixed arithmetic mean harmonic mean equality one variable others equal maximum inequality Maze Wagner",
+        "Tamás arithmetic geometric harmonic mean exact range product given sum sum reciprocals inequality extremal n positive numbers upper lower"
+      ],
+      "matched_arxiv_ids": [
+        "1409.0162",
+        "0910.0948",
+        "1410.4905"
+      ]
+    },
+    {
+      "id": "envelope",
+      "engine": "web search",
+      "queries": [
+        "\"thermodynamic volume\" \"Myers-Perry\" \"harmonic mean\" sharp spin entropy inequalities geometric arithmetic Penrose",
+        "\"Myers-Perry\" maximal entropy \"sum of squares\" spin extremal thermodynamic volume upper bound fixed mass angular momenta even odd D"
+      ],
+      "matched_arxiv_ids": [
+        "1012.2888",
+        "0808.2165"
+      ]
+    },
+    {
+      "id": "mean2",
+      "engine": "web search",
+      "queries": [
+        "Maze Wagner arithmetic harmonic geometric mean inequality sharp bounds two fixed means geometric mean maximum arxiv",
+        "arxiv sharp bounds arithmetic geometric harmonic means knowing two of the means equal weights Maze Wagner"
+      ],
+      "matched_arxiv_ids": [
+        "0910.0948",
+        "1209.3350",
+        "2607.24123",
+        "1409.0162",
+        "2008.04067",
+        "2211.10751"
+      ]
+    },
+    {
+      "id": "mean3",
+      "engine": "web search",
+      "queries": [
+        "inequalities sharp bounds geometric mean \"arithmetic and harmonic means\" fixed maximum inequalities n positive variables harmonic arithmetic known product extremal"
+      ],
+      "matched_arxiv_ids": [
+        "2607.24123"
+      ]
+    },
+    {
+      "id": "method1",
+      "engine": "web search",
+      "queries": [
+        "\"Myers-Perry\" \"thermo-volumetric\" site:hexagonmath.org OR site:irsi.ai OR site:overleaf.com OR site:research.shunyaekam.com OR site:trureturing.org OR site:arxiv.org",
+        "\"2609.14108\" site:research.shunyaekam.com OR site:trureturing.org OR site:hexagonmath.org OR site:pubphys.com"
+      ],
+      "matched_arxiv_ids": []
+    },
+    {
+      "id": "method2",
+      "engine": "web search",
+      "queries": [
+        "\"thermo-volumetric\" \"black holes\" \"inequality\" arXiv mass entropy -site:arxiv.org -site:borowiecki.dev -site:pith.science \"Myers-Perry\" proof conjecture",
+        "\"mass-volume inequality\" asymptotically flat singly rotating black hole volume spin \"Myers Perry\" isoperimetric upper bound"
+      ],
+      "matched_arxiv_ids": [
+        "2609.14108",
+        "1808.05703",
+        "1808.04034",
+        "1808.03973",
+        "1808.03903",
+        "1808.03472",
+        "1902.06783",
+        "1902.03621"
+      ]
+    },
+    {
+      "id": "method3",
+      "engine": "arXiv full text literature search",
+      "queries": [
+        "\"Myers-Perry\" \"volume\" \"isoperimetric\" \"single\" \"counterexample\" \"thermodynamic\" \"Penrose\" black hole"
+      ],
+      "matched_arxiv_ids": [
+        "2609.14108",
+        "2010.11203",
+        "1401.2586",
+        "1603.07267",
+        "1201.2340"
+      ]
+    },
+    {
+      "id": "MpFound",
+      "engine": "web search",
+      "queries": [
+        "\"black holes in higher dimensional space-times\" Myers Perry 1986 original solution DOI horizon equation higher dimensions single spin Myers rotations 1986 Annals of Physics"
+      ],
+      "matched_arxiv_ids": [
+        "1703.01771",
+        "0811.2225",
+        "1603.02442"
+      ]
+    },
+    {
+      "id": "unb1",
+      "engine": "web search",
+      "queries": [
+        "\"thermodynamic volume\" \"fixed mass\" unbounded \"Myers-Perry\" black hole asymptotically flat singly rotating spin bound maximum",
+        "\"thermodynamic volume\" \"ultraspinning\" asymptotically flat Myers-Perry diverges fixed energy mass volume unbounded"
+      ],
+      "matched_arxiv_ids": [
+        "1401.2586",
+        "1312.6810"
+      ]
+    },
+    {
+      "id": "unb2",
+      "engine": "arXiv full text literature search",
+      "queries": [
+        "\"Myers-Perry\" \"volume\" \"thermodynamic volume\" fixed mass unbounded ratio asymptotically flat isoperimetric diverges ultraspinning"
+      ],
+      "matched_arxiv_ids": [
+        "1401.2586",
+        "2609.14108",
+        "1512.02293",
+        "1603.07267",
+        "1001.2220"
+      ]
+    },
+    {
+      "id": "angular1",
+      "engine": "web search",
+      "queries": [
+        "\"thermodynamic volume\" \"Myers-Perry\" isoperimetric \"fixed angular momentum\" mass spins geometric Penrose total spin bound",
+        "\"mass\" \"thermodynamic volume\" \"Myers-Perry\" \"isoperimetric\" spin parameter inequality sum of squared angular momenta D>=6 threshold"
+      ],
+      "matched_arxiv_ids": [
+        "2609.14108",
+        "1401.2586"
+      ]
+    },
+    {
+      "id": "angular2",
+      "engine": "arXiv full text literature search",
+      "queries": [
+        "\"spin\" \"Myers-Perry\" \"thermodynamic volume\" \"isoperimetric\" \"angular momenta\" fixed mass upper bound area volume asymptotically flat"
+      ],
+      "matched_arxiv_ids": [
+        "1401.2586",
+        "2609.14108",
+        "2512.07825",
+        "1603.07267",
+        "1308.5403"
+      ]
+    },
+    {
+      "id": "uniq_cuts",
+      "engine": "web search",
+      "queries": [
+        "\"Myers-Perry\" (\"53.495\" OR \"247.951\" OR \"3.721717\" OR \"3.936495\") isoperimetric thermodynamic volume spin black holes",
+        "\"Myers-Perry\" \"Penrose\" \"26 + 6\" \"rotation\" \"volume\" isoperimetric bound thermo-volumetric",
+        "\"thermo-volumetric\" \"single-spin\" counterexamples mass inequality \"angular momenta\" 2609.14108"
+      ],
+      "matched_arxiv_ids": [
+        "2609.14108",
+        "2602.17306",
+        "2611.27884",
+        "2610.21608",
+        "2612.10039",
+        "2612.09779",
+        "2612.06037",
+        "2612.03620",
+        "2611.12460",
+        "2610.30070",
+        "2610.29084",
+        "2610.28017",
+        "2610.20765",
+        "2610.18994"
+      ]
+    },
+    {
+      "id": "uniq_norm",
+      "engine": "web search",
+      "queries": [
+        "\"asymptotically flat\" \"thermodynamic volume\" \"upper bound\" \"angular momenta\" volume mass fixed entropy Kerr Myers Perry black hole refinement",
+        "\"reverse isoperimetric inequality\" \"angular momenta\" \"Myers-Perry\" sum fixed mass maximizes volume single-spin ultra spinning bounds rotating even dimensions"
+      ],
+      "matched_arxiv_ids": [
+        "2609.14108",
+        "1504.07529",
+        "1401.2586"
+      ]
+    }
+  ],
+  "metadata_and_correction_queries": [
+    "\"A note on the weighted harmonic-geometric-arithmetic means inequalities\" Maze Wagner doi mathematical inequalities application",
+    "Dolan 1312.6810 corrigendum 199601 rotational black holes ensemble Eq 48 corrected 2014 arXiv v4 Hessian",
+    "\"2609.14108\" (erratum OR corrigendum OR \"comment on\" OR revised) Mann Pourhassan Dehghani \"isoperimetric\""
+  ],
+  "additional_passes": [
+    {
+      "stage": "ordering",
+      "group": 1,
+      "engine": "Web search",
+      "queries": [
+        "\"2609.14108\" -site:arxiv.org \"thermo-volumetric\" comment on black hole volume erratum",
+        "\"thermo-volumetric inequality\" black holes rotating Myers Perry algebraic solution violations correction 2026",
+        "\"Thermovolumetric inequality\" mass Kerr-Perry flat singly spinning"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 2,
+      "engine": "arXiv literature search",
+      "queries": [
+        "\"2609.14108\" \"thermodynamic volume\" \"Myers\"",
+        "\"thermo-volumetric\" \"isoperimetric\" \"Kerr\"",
+        "\"Penrose isoperimetric\" rotating \"mass\" \"thermodynamic volume\""
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 3,
+      "engine": "arXiv literature search",
+      "queries": [
+        "\"Myers-Perry\" \"fixed mass\" \"thermodynamic volume\" \"Casimirs\"",
+        "\"asymptotically flat\" \"J^2\" \"mass\" \"thermodynamic volume\" Kerr Schwarzschild larger",
+        "\"unbounded\" \"thermodynamic volume\" \"ultraspinning\" \"Perry\""
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 4,
+      "engine": "arXiv literature search",
+      "queries": [
+        "\"thermodynamic volume\" \"angular momenta\" \"bound\" \"fixed mass\" Kerr-AdS",
+        "\"sum of the squares\" \"angular momenta\" \"thermodynamic volume\" Schwarzschild bound",
+        "refined \"isoperimetric\" rotating Kerr black hole \"J^2/(M V)\""
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 5,
+      "engine": "arXiv literature search",
+      "queries": [
+        "\"Myers Perry\" \"angular momentum\" Casimir extremisation \"horizon area\" entropy keeping norm fixed",
+        "\"Myers-Perry\" \"sum of squares\" \"angular momenta\" extremal horizon maximum area entropy \"phase space\"",
+        "\"Myers-Perry\" \"angular momentum\" \"entropy\" region \"phase diagram\" odd even extremal spin norm"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 6,
+      "engine": "Web search",
+      "queries": [
+        "\"thermodynamic volume\" \"mass-volume\" inequality Kerr rotating black holes Schwartzchild isoperimetric",
+        "\"thermodynamic volume\" \"Schwarzschild\" \"same mass\" rotating volume comparison flat black holes Kerr",
+        "\"thermodynamic volume\" \"upper bound\" \"ADM mass\" black hole inequality volume mass rotating Kerr"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 7,
+      "engine": "arXiv literature search",
+      "queries": [
+        "Kerr black hole \"mass-volume\" \"Schwarzschild\" thermodynamic inequalities mass-volume bound \"isoperimetric\"",
+        "\"volume–mass\" \"thermodynamic volume\" Kerr asymptotically flat Schwarzschild inequality",
+        "\"thermodynamic volume\" maximal Schwarzschild mass bound \"fixed mass\" rotating black holes upper bound"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 8,
+      "engine": "arXiv literature search",
+      "queries": [
+        "\"asymptotically flat\" \"effective volume\" \"mass\" rotating inequalities Myers Perry \"Kerr\"",
+        "\"effective volume\" Penrose isoperimetric inequality thermodynamics black holes rotating",
+        "ultraspinning volume asymptotically flat black hole \"inequality\" generalized reverse isoperimetric product of rotation parameters"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 9,
+      "engine": "Web search",
+      "queries": [
+        "\"Refined thermodynamics of black holes with proper conserved charges\" erratum (28) Tavlayan Tekin flat",
+        "\"Tavlayan\" \"Tekin\" \"effective volume\" asymptotically flat Kerr black holes correcting formula",
+        "\"2407.04002\" \"effective volume\" Kerr corrections thermodynamic volume"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 10,
+      "engine": "arXiv literature search",
+      "queries": [
+        "\"ultraspinning surface\" \"Myers-Perry\" analytical condition negative Hessian thermodynamic instability generic multi spin",
+        "\"Myers-Perry\" Hessian \"thermodynamic instability\" \"unequal\" nonzero spins \"isoperimetric\"",
+        "entropy \"concavity\" \"Myers-Perry\" logarithm of horizon spin ratio higher-dimensional black holes threshold condition"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 11,
+      "engine": "Web search",
+      "queries": [
+        "\"ultraspinning\" \"fixed mass\" \"negative eigenvalues\" one nonzero Myers-Perry arbitrary spin criterion higher dimensions Hessian",
+        "\"angular momentum space\" \"Myers-Perry\" \"stability\" \"ultraspinning surfaces\" criterion",
+        "\"Myers-Perry\" \"entropy\" \"supporting\" concavity at fixed mass angular momentum estimate"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 12,
+      "engine": "Web search",
+      "queries": [
+        "\"Myers-Perry\" \"7.314058\" ultraspinning black holes",
+        "\"Myers-Perry\" \"1.929175\" OR \"1.984060\" volume",
+        "\"3.721717\" \"3.936495\" \"black hole\" spinning",
+        "\"247.95186\" OR \"53.49545\" \"Kerr\" isoperimetric inequality"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 13,
+      "engine": "Web search",
+      "queries": [
+        "\"x^3-244\" \"976\" \"960\" black hole horizon radius \"spin\"",
+        "\"26+6sqrt(21)\" black holes entropy Kerr black hole inequality",
+        "\"485\" \"Myers-Perry\" \"reentrant\" \"isoperimetric\" rotating midpoint inequality"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 14,
+      "engine": "Web search",
+      "queries": [
+        "sharp \"geometric mean\" bounds \"given\" \"arithmetic and harmonic means\" reciprocal sums positive numbers Maze Wagner",
+        "\"geometric mean\" \"fixed\" \"arithmetic mean\" \"harmonic mean\" upper bound reciprocal constraint inequalities optimal product k equal largest numbers",
+        "\"log\" maximization product numbers under sum and sum of reciprocals inequality sharp bound harmonic weighted geometric mean monotonic"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 15,
+      "engine": "arXiv literature search",
+      "queries": [
+        "\"Myers Perry\" \"re-entrant\" asymptotically flat two spins thermodynamic volume inequality spin ratios threshold orderings",
+        "\"reentry\" angular momentum ratio reverse isoperimetric inequality black holes sign changes \"thermodynamic volume\"",
+        "\"double crossing\" \"isoperimetric inequality\" rotating black holes two signs black holes Kerr spin volume"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 16,
+      "engine": "Web search",
+      "queries": [
+        "\"Myers-Perry\" \"mass volume\" black hole \"critical spin\" Kerr angular momenta threshold isoperimetric inequality fixed charges",
+        "\"thermo-volumetric\" \"Myers-Perry\" analytic spin ratios sign flip 2026 \"threshold\"",
+        "\"black holes\" \"isoperimetric\" \"spin ratio\" thermodynamic volume mass Penrose bound spins"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 18,
+      "engine": "Web search",
+      "queries": [
+        "\"Myers-Perry\" \"volume thermodynamique\" inégalité isopérimétrique \"masse\" trou noir \"2609.14108\"",
+        "\"desigualdad\" \"volumen termodinámico\" \"Myers-Perry\" penrose masa rotación"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 19,
+      "engine": "Web search",
+      "queries": [
+        "site:github.com lean \"Myers-Perry\" black hole thermodynamic mass radius volume isoperimetric",
+        "site:github.com \"2609.14108\" lean physics proof isoperimetric criterion",
+        "site:leanprover-community.github.io \"Myers-Perry\" isoperimetric \"thermodynamics\"",
+        "site:reservoir.lean-lang.org black hole \"Myers-Perry\" inequality"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 20,
+      "engine": "Web search",
+      "queries": [
+        "site:zenodo.org \"2609.14108\" \"black hole\" inequality",
+        "site:physics.stackexchange.com \"Myers-Perry\" \"thermodynamic volume\" isoperimetric mass",
+        "site:theoryofeverything.ai black hole thermodynamic volume lean isoperimetric",
+        "site:aristotle.harmonic.fun \"Myers-Perry\" black hole inequality"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 21,
+      "engine": "Web search",
+      "queries": [
+        "\"A note on the weighted harmonic-geometric-arithmetic\" sharp \"optimal\" reciprocal bound means \"Maze\" Wagner geometric harmonic means complementary",
+        "\"A note on the weighted harmonic-geometric-arithmetic means inequalities\" simple proof refinements upper logarithm product sum harmonic",
+        "\"Maze\" \"Wagner\" \"harmonic\" \"product\" \"Inequalities\" upper bound arithmetic mean fixed \"proof\""
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 22,
+      "engine": "Web search",
+      "queries": [
+        "site:hexagonmath.org \"Myers-Perry\" \"isoperimetric\" black hole thermodynamic inequality volume",
+        "site:hexagonmath.org \"Mann\" \"2609.14108\"",
+        "site:hexagonmath.org \"Maze\" \"Wagner\" harmonic geometric mean inequality logarithmic sharp proof"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 23,
+      "engine": "Web search",
+      "queries": [
+        "\"242.3494\" \"Myers-Perry\" black holes \"ratio\" 6",
+        "\"222.871608\" Kerr black holes \"242.9836\" volume",
+        "\"109-13\" \"sqrt(65)\" isoperimetric mass black hole Myers-Perry thermodynamic"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 24,
+      "engine": "Web search",
+      "queries": [
+        "site:iopscience.iop.org \"199601\" \"Dolan\" \"thermodynamic stability\" equations \"corrigendum\"",
+        "10.1088/0264-9381/31/19/199601 \"Dolan\" rotating black holes corrigendum appendix"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 1,
+      "engine": "arXiv literature search",
+      "queries": [
+        "\"Myers-Perry\" thermodynamic mass entropy angular momenta \"extremal\" all dimensions entropy maximized single spin equal angular momenta",
+        "\"Myers-Perry\" \"sum of squares\" \"fixed mass\" \"horizon area\" independent rotation parameters lower bound",
+        "\"Myers-Perry\" \"quadratic Casimir\" entropy horizon area fixed mass extrema spin norm"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 2,
+      "engine": "Web search",
+      "queries": [
+        "\"Myers-Perry\" \"fixed total angular momentum\" \"entropy\" unequal angular momenta singly spinning angular momentum norm horizon area",
+        "\"Myers-Perry\" \"maximum entropy\" given angular momenta mass \"equal spins\" horizon",
+        "\"Myers-Perry\" \"sum of squares\" spins angular momenta horizon area fixed Euclidean norm maximum"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 3,
+      "engine": "Web search",
+      "queries": [
+        "\"On explicit thermodynamic functions\" \"Pidokrajt\" \"Myers-Perry\" mass formula erratum DOI",
+        "\"Exact constraints on\" \"Myers Perry\" \"horizon radius\" entropy radius extremal spins Doukas critical bound spin",
+        "\"bounds\" \"Myers-Perry\" \"fixed mass\" area maximum entropy over angular momentum components norm"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 4,
+      "engine": "arXiv literature search",
+      "queries": [
+        "\"Schur-convexity\" \"Myers-Perry\" entropy horizon radius asymptotically flat rotating black holes",
+        "\"majorization\" \"Myers Perry\" angular momentum entropy rotating black holes horizon",
+        "\"Myers-Perry\" \"AM-GM\" \"sum of the squares\" rotation parameters upper bound entropy angular momenta horizon area"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 5,
+      "engine": "Web search",
+      "queries": [
+        "\"Schur-convex\" \"Myers-Perry\" black hole entropy angular momenta",
+        "\"majorization\" \"Myers–Perry\" entropy inequality mass extremal angular momenta rotating black holes",
+        "\"Myers-Perry\" \"quadratic Casimir\" entropy black holes norm angular momenta maximum minimum entropy"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 6,
+      "engine": "arXiv literature search",
+      "queries": [
+        "\"area-angular momentum\" inequalities arbitrary dimensions Myers Perry horizon area entropy lower upper sharp Hennigar Reall Hollands",
+        "\"area bounds\" \"angular momenta\" \"Myers-Perry\" horizon area given mass nonextreme inequality rotating black holes quantization",
+        "\"entropy bound\" \"fixed\" higher dimensional Myers Perry angular momentum high spins spherical black holes parameter space entropy maximal"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 7,
+      "engine": "Web search",
+      "queries": [
+        "\"Myers-Perry\" \"area-angular momentum\" inequality Hollands lower bound extremal higher dimensions arbitrary horizon area geometrical inequality",
+        "\"Myers-Perry\" \"horizon area\" \"upper bound\" arbitrary dimension angular momentum fixed asymptotically flat bound extremal solution",
+        "\"Myers-Perry\" d dimensions Penrose mass angular momentum area inequalities lower upper horizon area Dain 2026"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 8,
+      "engine": "arXiv literature search",
+      "queries": [
+        "\"area-angular momentum inequality\" \"higher dimensions\" stationary horizons angular momenta multipliers Hollands black hole entropy",
+        "\"A Penrose inequality\" high dimension angular momenta Myers-Perry entropy products sums area Kaluza Klein black hole bound all dimensions",
+        "\"area-angular momentum\" higher dimensions Galloway black hole entropy U(1)^{D-3} extremal Myers-Perry general inequality"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 9,
+      "engine": "arXiv literature search",
+      "queries": [
+        "\"fixed mass and angular momentum\" \"Myers-Perry\" black hole \"entropy\" angular momenta distribution dimensions \"higher\"",
+        "\"Myers-Perry\" \"total spin\" entropy \"multiple\" angular momenta angular momentum norm equality maximal entropy",
+        "\"fixed\" \"angular momentum squared\" \"Myers-Perry\" constraints entropy angular momenta norm in higher dimensions"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 10,
+      "engine": "Web search",
+      "queries": [
+        "\"Myers-Perry\" \"upper bound on the horizon radius\" rotation parameters asymptotically flat",
+        "\"horizon radius\" \"Myers-Perry\" \"arithmetic-geometric\" mean horizon equation black hole entropy",
+        "\"Myers-Perry\" \"horizon radius\" distribution over rotation planes \"upper bound\" \"lower bound\" all dimensions extremality"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 11,
+      "engine": "arXiv literature search",
+      "queries": [
+        "\"thermodynamics\" \"Myers Perry\" mass \"product\" horizon constraints extremal multiparameter surface no horizon arbitrary D positive temperature all angular momenta",
+        "\"Myers-Perry\" \"geometric mean\" \"angular momenta\" rotational parameters horizon area mass entropy extremal bound",
+        "extremal Spin bound Myers Perry black hole given mass independent rotation D>10 proof upper bound angular momenta asymptotically flat"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 12,
+      "engine": "arXiv literature search",
+      "queries": [
+        "\"EVH\" \"Myers-Perry\" one vanishing angular momentum fixed mass product extremality entropy zero odd dimension flat space",
+        "\"vanishing horizon\" \"Myers Perry\" odd \"angular momenta\" extremal D=2n+1 product constraints",
+        "\"EVH\" \"Myers-Perry\" zero area horizon \"asymptotically flat\" limit rotating black holes general dimensions"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 13,
+      "engine": "Web search",
+      "queries": [
+        "\"EVH\" \"odd-dimensional\" \"Myers-Perry\" \"rotation parameters\" flat space zero entropy mass product spins minimum angular momentum",
+        "\"EVH\" \"flat\" Myers Perry \"mass\" product one spin vanishing D dimensional black hole horizon zero entropy"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 14,
+      "engine": "Web search",
+      "queries": [
+        "\"Myers-Perry\" \"fixed mass\" \"rotation planes\" \"equal spins\" area angular momentum distributed black hole entropy parameter space",
+        "\"Myers-Perry\" \"angular momentum norm\" spin black hole volume mass highest entropy",
+        "\"Myers Perry\" \"fixed angular momentum\" \"total angular momentum\" all dimensions smallest largest horizon radius singly spinning black hole"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 15,
+      "engine": "Web search",
+      "queries": [
+        "\"Myers-Perry\" \"sum of the squares\" \"Production and evaporation\" black holes entropy multiple spins dimension",
+        "\"Myers-Perry\" angular momenta \"squares of the rotation parameters\" entropy horizon inequality spin"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 16,
+      "engine": "arXiv literature search",
+      "queries": [
+        "\"thermodynamic volume\" \"entropy\" \"angular momenta\" \"mass\" higher dimensions V(M,S,J) sum J squares Myers Perry \"flat\" inequality",
+        "\"Kerr\" \"thermodynamic volume\" \"S²\" \"π\" \"angular momenta\" thermodynamic volume square relation entropy fixed mass four higher dimensions",
+        "\"Myers-Perry\" fixed \"thermodynamic volume\" \"entropy\" \"sum\" asymptotically flat isoperimetric equality bounds VJ area"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 17,
+      "engine": "arXiv literature search",
+      "queries": [
+        "\"EVH\" \"Myers-Perry\" \"sum\" products rotation parameters arithmetic geometric means fixed mass vanishing radius threshold entropy",
+        "\"equal angular momenta\" \"Myers-Perry\" area \"Ruppeiner\" \"maximal spin\" extremal mass minimum length entropy bound general even odd dimensions",
+        "\"horizon area\" \"fixed mass\" \"Myers-Perry\" \"phase space\" two spins critical angular momenta extremal comparison extremal curve distribution maximum area"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 18,
+      "engine": "Web search",
+      "queries": [
+        "\"Myers-Perry\" \"angular momentum norm\" horizon thermodynamics area inequality entropy measure",
+        "\"Myers–Perry\" thermodynamic \"quadratic invariant\" horizon spin angular momenta maximisation equal angular momenta",
+        "\"Myers-Perry\" angular momentum \"fixed norm\" entropy Kerr black hole optimization temperature minimum horizon radius"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 19,
+      "engine": "Web search",
+      "queries": [
+        "Dolan \"Intrinsic\" \"angular momenta\" Myers Perry black hole rotating thermodynamic volume squared entropy higher dimensional thermodynamic geometry",
+        "\"The thermodynamic stability\" Dolan \"Myers-Perry\" linear entropy curvature angular momentum vector fixed norm dimensions"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 20,
+      "engine": "Web search",
+      "queries": [
+        "Karamata inequality majorization convex functions theorem mathematical encyclopedia Karamata 1932 Marshall Olkin 3.C.1",
+        "Marshall Olkin Arnold Inequalities theory of majorization and its applications convex Karamata theorem Schur concave 2011 DOI Springer"
+      ]
+    }
+  ]
+}

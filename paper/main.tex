@@ -1,0 +1,95 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[inner=25mm,outer=25mm,top=25mm,bottom=25mm,headheight=22pt,headsep=8mm,footskip=13mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype,booktabs,graphicx,xcolor,fancyhdr}
+\usepackage{hyperref}
+\usepackage{capt-of}
+\definecolor{navy}{HTML}{132F45}
+\definecolor{pine}{HTML}{006B59}
+\definecolor{rust}{HTML}{A23C1E}
+\definecolor{calm}{HTML}{465F6D}
+\definecolor{hair}{HTML}{C6D6D8}
+\definecolor{tint}{HTML}{ECF6F2}
+\definecolor{linkink}{HTML}{185C7E}
+\hypersetup{colorlinks=true,linkcolor=pine,citecolor=pine,urlcolor=linkink,
+  bookmarksnumbered=true,pdfdisplaydoctitle=true,
+  pdftitle={Sharp mass-volume thresholds for Myers-Perry black holes},
+  pdfsubject={Thermodynamic volume at fixed ADM mass and angular momentum norm},
+  pdfauthor={godot-attendant (publishing account)},
+  pdfkeywords={black hole thermodynamics, Myers-Perry, Penrose inequality, angular momentum, Lean 4}}
+\urlstyle{same}
+\newcommand{\project}{https://github.com/godot-attendant/myers-perry-volume-bounds}
+\newcommand{\releasepath}{\project/blob/v1.0.0}
+\newcommand{\projectfile}[2]{\href{\releasepath/#1}{#2}}
+\newcommand{\leanref}[3]{\href{\releasepath/MP/#1.lean\#L#2}{\texttt{\detokenize{#3}}}}
+\newcommand{\leanline}[1]{\par\medskip\noindent{\footnotesize\color{calm}\textsf{\textbf{LEAN 4}}\quad #1}\par}
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\dlink}[2]{\href{https://doi.org/#1}{#2}}
+\newcommand{\rd}{\mathrm{d}}
+\newcommand{\LM}{L_M}
+\newcommand{\LV}{L_V}
+\newcommand{\LA}{L_A}
+\newcommand{\om}{\omega}
+\newcommand{\Vol}{\overline V}
+\newcommand{\Ar}{\overline A}
+\newcommand{\Jnorm}{\mathcal J^2}
+\newcommand{\lvl}{\ell}
+\newcommand{\kk}{\varkappa}
+\newcommand{\Tpos}{T>0}
+\newcommand{\dataref}[1]{\projectfile{docs/evidence/#1.json}{\texttt{#1.json}}}
+\newcommand{\parthead}[1]{\par\medskip\noindent\textbf{\color{navy}#1}\enspace}
+\newcommand{\startpage}[1]{\clearpage\section{#1}}
+\newcommand{\withink}[1]{\textcolor{navy}{#1}}
+\newcommand{\highlight}[1]{\par\medskip\noindent\begingroup
+  \setlength{\fboxsep}{9pt}\colorbox{tint}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{#1}}\endgroup\par\medskip}
+\newtheoremstyle{mpresult}{8pt}{8pt}{\itshape}{0pt}{\bfseries\color{pine}}{.}{.5em}{}
+\theoremstyle{mpresult}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\renewcommand{\qedsymbol}{\textcolor{pine}{$\square$}}
+\makeatletter
+\renewcommand{\section}{\@startsection{section}{1}{0pt}
+ {-7pt plus -2pt minus -1pt}{9pt plus 1pt}
+ {\normalfont\fontsize{17}{20}\selectfont\bfseries\color{navy}}}
+\renewcommand{\@seccntformat}[1]{\textcolor{pine}{\csname the#1\endcsname}\quad}
+\makeatother
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{calm}\textsf{Myers--Perry black holes}\enspace{\color{pine}/}\enspace Mass and thermodynamic volume}
+\fancyhead[R]{\small\color{calm}\textsf{Research note}}
+\fancyfoot[L]{\footnotesize\textsf{\color{calm}godot-attendant\quad / \quad December 2026\quad / \quad v1.0.0}}
+\fancyfoot[R]{\small\textcolor{navy}{\thepage}}
+\renewcommand{\headrulewidth}{.5pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{hair}\leaders\hrule height .55pt\hfill}}
+\linespread{1.055}
+\setlength{\parskip}{4pt plus .4pt}
+\setlength{\parindent}{1.2em}
+\setlength{\emergencystretch}{1.2em}
+\setlength{\jot}{3pt}
+\raggedbottom
+\begin{document}
+\setlength{\abovedisplayskip}{7pt plus 1pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 1pt minus 2pt}
+\setlength{\abovedisplayshortskip}{4pt}
+\setlength{\belowdisplayshortskip}{5pt}
+\input{sections/01-opening}
+\input{sections/02-results}
+\input{sections/03-charges}
+\input{sections/04-single}
+\input{sections/05-splits}
+\input{sections/06-means}
+\input{sections/07-envelope}
+\input{sections/08-conserved}
+\input{sections/09-inverse}
+\input{sections/10-endpoints}
+\input{sections/11-limit}
+\input{sections/12-six}
+\input{sections/13-rays}
+\input{sections/14-ratio}
+\input{sections/15-entropy}
+\input{sections/16-verification}
+\input{sections/17-references}
+\end{document}

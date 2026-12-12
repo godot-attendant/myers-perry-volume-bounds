@@ -1,0 +1,68 @@
+\startpage{How small can the volume be?}\label{sec:limit}
+
+For a positive radius, \eqref{eq:affine} makes the angular term alone
+a strict lower bound. The following result decides when that lower
+bound is sharp. It includes the threshold itself.
+
+\begin{theorem}[Sharp angular lower bound]\label{thm:glb}
+Let $V_J=4\pi\Jnorm/[(D-1)M]$. Every $V\in\mathcal V$ satisfies $V>V_J$,
+and
+\begin{equation}\label{eq:floor}
+ \inf\mathcal V=V_J
+ \quad\Longleftrightarrow\quad D=2k+3\ \text{and}\ w\ge k .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+By \eqref{eq:affine} sharpness is equivalent to arbitrarily small
+admissible radii. The static case has a single positive radius.
+Take $Q>0$. For small $r$ we have $s=Q/r^2\ge s_0$, so the second line of
+\eqref{eq:test} applies. Since $a\le b$, $v\ge1$ and $b=(k+v)/h$,
+\begin{equation}\label{eq:tail}
+ hs\le hNb\le N^2v,\qquad
+ a=\frac{1+k/v}{h}\le\frac{1+kN^2r^2/(hQ)}{h},\qquad
+ r^2 b\le\frac{Q+Nr^2}{k}.
+\end{equation}
+Consequently every such radius satisfies
+\begin{equation}\label{eq:tailmass}
+ \mu<
+ \frac{1+kN^2r^2/(hQ)}{h}
+ \left(\frac{Q+Nr^2}{k}\right)^k r^{n-2k}.
+\end{equation}
+In even dimensions the right side tends to zero, which is impossible.
+In odd dimensions it tends to $(Q/k)^k$, giving $\mu\le(Q/k)^k$,
+equivalently $w\ge k$.
+
+Conversely, let $n=2k$ and $\mu\le(Q/k)^k$. Take any sufficiently small
+$r>0$, so that $H(r)\le\mu$. The admissible split \eqref{eq:odd} has
+product $(1+Q/(kr^2))^k$. The target $\mu/r^{2k}$ lies between $1+Q/r^2$
+and this product. The concentration path therefore realizes it exactly.
+\end{proof}
+
+\parthead{Locating an open endpoint.}
+For completeness one can locate the remaining positive infima by one
+scalar equation. For $Q>0$ let $P_*(s)$ denote the upper product in
+\eqref{eq:test} and set $W(s)=s/P_*(s)^{2/n}$.
+The function is continuous at $s_0$, where $W(s_0)=w_0$.
+On the second branch $s>s_0$, differentiating $a+kb=s+N$ and
+$1/a+k/b=h$ gives $\rd\log P_*/\rd s=1/(a+b)$. Hence
+\[
+ \frac{\rd\log W}{\rd s}
+ =\frac{(n-2)a+(n-2k)b+2N}{ns(a+b)}>0 .
+\]
+As $s\to\infty$, $a\to1/h$ and $b\sim s/k$.
+Thus $W$ tends to $k$ in odd dimensions and diverges in even dimensions.
+For $w\ge w_0$ in even dimensions, or $w_0\le w<k$ in odd dimensions,
+there is a unique $s_*\ge s_0$ with $W(s_*)=w$. The lower product test
+is strict at $s_*$ since $1+s_*<P_*(s_*)$. It remains strict just below
+$s_*$, where $W(s)<w$ ensures the upper test, including when $s_*=s_0$
+by \eqref{eq:w0}. At and above $s_*$ the upper test fails.
+The excluded lower radius is therefore $\sqrt{Q/s_*}$.
+Substituting $r^2=Q/s_*$ in \eqref{eq:affine} gives the infimum.
+
+The zero-area boundary has precedents in the analysis of extremal
+vanishing horizons \cite{evh,doukas}. We use only positive-radius states
+and make no assertion about a limiting spacetime.
+\leanline{\leanref{Limit}{162}{near_zero_iff}\quad
+\leanref{Floor}{30}{angular_floor_lt}\quad
+\leanref{Floor}{84}{angular_floor_iff}}

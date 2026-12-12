@@ -1,0 +1,56 @@
+\startpage{Six dimensions in two coordinate systems}\label{sec:six}
+
+For $D=6$ set $s=x_1+x_2$ and $p=x_1x_2$. Real nonnegative $x_i$
+exist for $s\ge0$ and $0\le p\le s^2/4$. The two further tests are
+\begin{equation}\label{eq:D6}
+ \tau=\frac{3+s-p}{1+s+p}>0,\qquad
+ \LM\ge\LV \ \Longleftrightarrow\ 64(1+s+p)^2\ge(4+s)^3 .
+\end{equation}
+At $p=0$ the positive crossing is $c=26+6\sqrt{21}$.
+On the excluded line $p=s+3$ equality reduces to
+\begin{equation}\label{eq:cubic}
+ U^3-244U^2-976U-960=0,\qquad 247.95186270<U<247.95186271 .
+\end{equation}
+The cubic divided by $U^2$ is strictly increasing for $U>0$.
+
+\noindent\includegraphics[width=\linewidth]{figures/regions.pdf}
+\begingroup\small\color{calm}
+\captionof{figure}{The two signs in six dimensions. The dark curves give nonstatic
+equality. Dashed boundaries have $T=0$ and are excluded. The open circles
+mark the upper cutoffs. A and B share $s$. C and D share $M$ and $\Jnorm$.}
+\label{fig:regions}
+\endgroup
+
+\parthead{Reading the panels.}
+In (a), A has $x=(64,0)$ and B has $x=(63,1)$.
+The margins $P^2-B(s)^3$ are $-688$ and $11471$.
+In (b) put $z=r/\LM$. The horizon fixes
+$a_1^2a_2^2/\LM^4=z(1-z^3-wz)$. For $w\ge2$ nonnegativity forces
+$z\le1$, so the product is at most $1\le w^2/4$. The remaining tests are
+\[
+ z^3+wz\le1,\qquad 4z^3+2wz>1,\qquad
+ \LM\ge\LV \ \Longleftrightarrow\ z^2+w/4\le1 .
+\]
+The extremal curve agrees with \cite{er,doukas}.
+Take $\mu=57$, $Q=56$. C has $r=1$ and $a_i^2=(56,0)$.
+D has $r=3/4$ and $a_i^2=(448\pm\sqrt{197905})/16$.
+Their reduced volumes are $855$ and $13281/16$.
+
+\parthead{All three signs at one norm.}
+With $\mu=8000$, $Q=1536$, take $a_i^2$ to be the two roots of
+$X^2-QX+C=0$, where $C=r(\mu-r^3-Qr)$. In every row $0<4C<Q^2$.
+\begin{center}\small
+\begin{tabular}{@{}rrrrrl@{}}
+\toprule
+$r$&$C$&$\tau$&$\Vol$&$\Vol/\LM^5$&Ordering\\
+\midrule
+3 & 10095 & $331/2000$ & $3\,144\,000$ & $393/400$ & $\LM>\LV$\\
+4 & 7168 & $71/125$ & $3\,200\,000$ & $1$ & $\LM=\LV$\\
+5 & 975 & $393/400$ & $3\,272\,000$ & $409/400$ & $\LM<\LV$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\leanline{\leanref{Six}{94}{six_exact}\quad
+\leanref{UnitSlice}{14}{six_unit_slice}\quad
+\leanref{Twins}{70}{equal_mass_pair}\quad
+\leanref{Triple}{125}{three_signs_six}}

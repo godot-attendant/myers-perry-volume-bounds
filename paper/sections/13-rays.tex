@@ -1,0 +1,59 @@
+\startpage{At most two crossings at a fixed spin ratio}\label{sec:rays}
+
+A different experiment fixes the proportions of the spins while varying
+their common scale. Choose $u_i\ge0$ with $\sum_i u_i=1$, and write
+$x_i=u_i s$. These $u_i$ are also the fractions $J_i^2/\Jnorm$ for
+nonzero norm. Define the logarithmic margin and its scaled derivative
+\begin{equation}\label{eq:F}
+ F(s)=2\sum_i\log(1+u_i s)-n\log B(s),\qquad G(s)=(m+s)^2 F'(s) .
+\end{equation}
+The margin has the sign of $\LM-\LV$, with $F(0)=0$ and $F'(0)=2-n/m>0$.
+
+\begin{theorem}[Shape of the failure set]\label{thm:ray}
+Suppose $0<x<y<z$ and $F(x),F(z)\le0$. Then $F(y)<0$.
+In particular there are at most two positive zeros, and the set of
+strict violations is an interval, possibly empty or unbounded.
+If the number of nonzero $u_i$ is at most $n/2$, then $F(x)<0$
+implies $F(y)<F(x)$ for every $y>x$.
+\end{theorem}
+
+\begin{proof}
+The derivative in \eqref{eq:F} gives
+\begin{equation}\label{eq:scaled}
+ G(s)=2\sum_i\frac{u_i(m+s)^2}{1+u_i s}-n(m+s).
+\end{equation}
+Subtracting its values at $0\le a<b$ gives the exact secant identity
+\begin{equation}\label{eq:secant}
+ \frac{G(b)-G(a)}{b-a}
+ =2\sum_i\left[1-\frac{(1-mu_i)^2}{(1+u_i a)(1+u_i b)}\right]-n .
+\end{equation}
+The right side increases weakly as either argument increases.
+There is at least one positive $u_i$ different from $1/m$ since
+$N<m$ and the $u_i$ sum to one. Its term increases strictly, proving
+strict convexity of $G$.
+
+If $F(y)\ge0$, apply the mean value theorem successively to
+$[0,x]$, $[x,y]$, $[y,z]$. This gives $a<b<c$ with $G(a)\le0$,
+$G(b)\ge0$, $G(c)\le0$. It contradicts strict convexity.
+In particular no third positive zero can lie between two others.
+
+Finally, discard axes with $u_i=0$. With at most $n/2$ remaining,
+\eqref{eq:secant} is nonpositive. If $F(x)<0$, the mean value theorem
+on $[0,x]$ gives a negative value of $G$ there. All later values stay
+negative, proving the last assertion.
+\end{proof}
+
+\parthead{Physical range of the ray.}
+The temperature factor $\tau$ decreases along the ray, so imposing
+$\tau>0$ preserves the interval property. At fixed mass,
+\begin{equation}\label{eq:dlogw}
+ \frac{\rd\log w}{\rd\log s}
+ =1-\frac{2}{n}\sum_i\frac{u_i s}{1+u_i s}=\frac{\tau}{n}>0 .
+\end{equation}
+Hence the same order of crossings is observed when varying the
+conserved spin norm on this branch. The next section shows that the
+two-crossing bound is attained before the zero-temperature endpoint.
+\leanline{\leanref{Ray}{79}{secant_identity}\quad
+\leanref{Ray}{149}{no_three_crossings}\quad
+\leanref{Ray}{175}{no_return}\quad
+\leanref{Reentry}{31}{two_crossing_chart}}

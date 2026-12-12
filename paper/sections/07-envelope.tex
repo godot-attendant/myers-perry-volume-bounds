@@ -1,0 +1,64 @@
+\startpage{A finite upper threshold in even dimensions}\label{sec:envelope}
+
+Let $D=2k+4$ with $k\ge1$, so that $n=2k+1$ and $N=k+1$.
+In terms of $Y_i=1+x_i$ the constraints are
+\begin{equation}\label{eq:even}
+ Y_i\ge1,\qquad \sum_iY_i=s+N,\qquad \tau=2\sum_iY_i^{-1}-1>0 .
+\end{equation}
+For $s<s_0=(k+1)(2k+1)$ the equal split has positive temperature
+and maximizes $P$. When $0<s<s_0$ that split gives $\LM>\LV$.
+At $s=s_0$ its temperature reaches zero. We now determine how much
+of its advantage can survive the restriction $\Tpos$.
+
+\parthead{The product supremum.}
+For $v\ge1$ set $b=2(k+v)$, $a=b/v$. The list $(a,b,\ldots,b)$
+has zero temperature since $a^{-1}+k/b=1/2$. It gives
+\begin{equation}\label{eq:param}
+ S(v)=a+kb-k-1,\qquad S(1)=s_0,\qquad
+ S'(v)=2k(1-v^{-2}).
+\end{equation}
+The function $S$ increases strictly from $s_0$ to infinity.
+For each $s\ge s_0$ choose its unique $v\ge1$. Lemma~\ref{lem:product}
+gives the full answer at that $s$,
+\begin{equation}\label{eq:sup}
+ \sup_{\text{admissible splits of }s} P=ab^k,\qquad P<ab^k
+ \quad\text{at every admissible split}.
+\end{equation}
+The approximants used in the proof are available since $a>1$.
+In particular a split with $\LM\ge\LV$ exists precisely when
+$(ab^k)^2>B(s)^n$. Strictness here determines the upper endpoint.
+
+\parthead{The sign along the zero-temperature boundary.}
+Put $H_k(v)=2kv^2+(2k^2+k+3)v+2k$.
+Then $B(S(v))=H_k(v)/((2k+2)v)$, and the limiting log margin is
+\begin{equation}\label{eq:E}
+ E(v)=2(k+1)\log b-2\log v-(2k+1)\log B(S(v)).
+\end{equation}
+Its derivative factors as
+\begin{equation}\label{eq:Eprime}
+ E'(v)=
+ -\frac{2k(v-1)[v^2+2(k-1)v+k(2k-1)]}{v(k+v)H_k(v)} .
+\end{equation}
+Every factor after the minus sign is positive for $v>1$. At $v=1$
+the equal split gives $E(1)>0$ by the product comparison alone.
+As $v\to\infty$, $E(v)=-\log v+O(1)$, so there is a unique zero
+$v_*>1$. This proves existence and uniqueness in \eqref{eq:upper}.
+
+\parthead{Completing Theorem~\ref{thm:total}.}
+Write $U=S(v_*)$. All $k+1$ entries on the limiting list at $U$
+are strictly greater than one. Expansion gives $1+U<ab^k$, hence
+$(1+U)^2<B(U)^n$ and $c_n<U$. The strict upper comparison is attainable
+for $0<s<U$ by \eqref{eq:sup} and the small-$s$ equal split.
+For $c_n\le s<U$ one can reach equality along the concentration path
+of Section~\ref{sec:splits}. At and above $U$ even equality is impossible.
+\parthead{What happens at $U$.}
+The distinction between a maximum and a supremum is observable here.
+Keeping $s=U$, approach the zero-temperature list from
+Lemma~\ref{lem:product}. Every member of this sequence has $\LV>\LM$
+while $\LV/\LM$ tends to one. Rescaling the radius to
+$r=(\mu/P)^{1/n}$ holds any chosen positive ADM mass fixed along the
+sequence. The norm $w$ tends to $u$ from above.
+\leanline{\leanref{Boundary}{117}{Even.pass_at_edge}\quad
+\leanref{Boundary}{161}{edge_anti}\quad
+\leanref{Boundary}{230}{edge_unique}\quad
+\leanref{Phase}{110}{even_phase}}

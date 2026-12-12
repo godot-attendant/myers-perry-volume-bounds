@@ -1,0 +1,52 @@
+{
+  "method": "Rational Taylor coefficients and a fixed-charge Jacobian solve",
+  "dimensions": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "seed": 13085403,
+  "signed_spin_cases": 130,
+  "positive_temperature": 103,
+  "hessian_directions": 206,
+  "large_axis_positive_curvature": 59,
+  "violations_at_positive_temperature": 30,
+  "additional_symmetric_cases": {
+    "D": 6,
+    "mu": "8000",
+    "sum_a2": "1536",
+    "states": [
+      {
+        "r": "3",
+        "product_a2": "10095",
+        "tau": "331/2000",
+        "reduced_V": "3144000",
+        "LM_vs_LV": ">"
+      },
+      {
+        "r": "4",
+        "product_a2": "7168",
+        "tau": "71/125",
+        "reduced_V": "3200000",
+        "LM_vs_LV": "="
+      },
+      {
+        "r": "5",
+        "product_a2": "975",
+        "tau": "393/400",
+        "reduced_V": "3272000",
+        "LM_vs_LV": "<"
+      }
+    ]
+  }
+}

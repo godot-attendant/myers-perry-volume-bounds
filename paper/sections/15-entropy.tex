@@ -1,0 +1,67 @@
+\startpage{A consequence for entropy at fixed mass}\label{sec:entropy}
+
+At fixed $M$, the entropy $S_{\rm BH}=\om\mu r/4$ is proportional to $r$
+and $J_i$ is proportional to $a_i=r y_i$, where $y_i=a_i/r$ is signed.
+A local affine upper support means an affine function of the full vector
+$J$ which agrees with the entropy at the given state and bounds it above
+on a neighbourhood among states of the same mass.
+Here the norm $\Jnorm$ may also change.
+
+\begin{theorem}[No local upper support]\label{thm:entropy}
+For $D\ge6$ and $\Tpos$, if $s>0$ and $\LM\le\LV$, the entropy has
+no local affine upper support at fixed mass.
+\end{theorem}
+\begin{proof}
+First, some axis has $x_i\ge c_n$. Otherwise \eqref{eq:box} would be
+strict, because at least one $x_i$ lies in $(0,c_n)$. By \eqref{eq:turn},
+\begin{equation}\label{eq:big}
+ (n-2)x_i>n .
+\end{equation}
+A supporting plane would give a vector $p$ such that the score
+$r(1+p\cdot y)$ has a local maximum, after moving the linear term to
+the left and dividing by a positive constant. Put $C=1+p\cdot y$ and
+$q_j=x_j/(1+x_j)$. Vary $y_j$ to $(1+t)y_j$ for one $j$ at a time.
+To preserve $\mu$, take
+\begin{equation}\label{eq:tiltS}
+ D_j(t)=1+q_j(2t+t^2),\qquad r(t)=rD_j(t)^{-1/n}.
+\end{equation}
+This is an exact mass constraint. Small changes preserve $\tau>0$
+and hence the outer horizon. The new score divided by $r$ is
+$(C+p_jy_jt)D_j(t)^{-1/n}$. Stationarity for every choice of $j$ gives
+\begin{equation}\label{eq:contact}
+ p_jy_j=2Cq_j/n,\qquad C\tau=n,\qquad C>0 ,
+\end{equation}
+where the second relation follows by summing the first.
+
+On the large axis $i$, \eqref{eq:big} gives $2(n-1)q_i/n>1$.
+For every $t>0$ the binomial expansion yields
+\[
+ (1+2q_i t/n)^n \ \ge\ 1+2q_i t+\frac{2(n-1)}{n}q_i^2t^2
+ \ >\ D_i(t).
+\]
+The tilted score therefore exceeds $rC$ arbitrarily close to the
+original state. This contradicts local maximality.
+\end{proof}
+
+\parthead{Relation to the entropy Hessian.}
+For comparison with \cite{dias,dolanStab}, the fixed-mass map $y\mapsto a$
+has Jacobian $r(I-y b^{\mathsf T}/n)$ with $b_j=2y_j/(1+y_j^2)$.
+Its determinant is $r^N\tau/n>0$. Use the resulting local chart and
+subtract the entropy tangent plane. Its linear part obeys \eqref{eq:contact}
+by stationarity. Along the same tilt the difference from the tangent
+plane is
+\[
+ S_{\rm BH} C \left[(1+2q_i t/n)D_i(t)^{-1/n}-1\right].
+\]
+The gradient of the difference vanishes at contact, so differentiating twice gives
+\begin{equation}\label{eq:curv}
+ \delta J^{\mathsf T}(\nabla_J^2 S_{\rm BH})\delta J
+ =\frac{2S_{\rm BH}q_i}{\tau}\left(\frac{2(n-1)q_i}{n}-1\right)>0,
+ \qquad \delta J_j=(\delta_{ij}-2q_i/n)J_j .
+\end{equation}
+This independent differential calculation is supplementary. The theorem
+uses finite variations. Neither argument establishes a growing gravitational
+mode, a nonlinear instability or its onset \cite{em,dias}.
+\leanline{\leanref{Entropy}{30}{IsCut.large_axis_of_le}\quad
+\leanref{Deform}{123}{mass_tilt}\quad
+\leanref{Entropy}{162}{no_local_support_of_le}}

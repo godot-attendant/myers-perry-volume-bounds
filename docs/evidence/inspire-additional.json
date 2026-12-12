@@ -1,0 +1,304 @@
+{
+  "date_utc": "2026-12-12",
+  "scope": "Ordering and inverse-problem searches. Totals refer to indexed records for each full-text query. Records may recur. Bare integers denote INSPIRE records, other IDs denote arXiv entries. URLs rerun live queries.",
+  "searches": [
+    {
+      "stage": "ordering",
+      "group": 1,
+      "query": "find fulltext \"Myers-Perry\" and fulltext \"thermodynamic volume\" and fulltext \"ultraspinning\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22Myers-Perry%22+and+fulltext+%22thermodynamic+volume%22+and+fulltext+%22ultraspinning%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 17,
+      "returned_identifiers": [
+        "2609.14108",
+        "2512.07825",
+        "2506.19941",
+        "2112.07649",
+        "2106.14218",
+        "1686007",
+        "1708.08654",
+        "1706.06442",
+        "1705.05482",
+        "1702.03448",
+        "1611.02324",
+        "1608.06147",
+        "1603.07267",
+        "1512.09106",
+        "1512.02293",
+        "1504.07529",
+        "1401.2586"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 2,
+      "query": "find fulltext \"Myers-Perry\" and fulltext \"thermodynamic volume\" and fulltext \"Penrose inequality\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22Myers-Perry%22+and+fulltext+%22thermodynamic+volume%22+and+fulltext+%22Penrose+inequality%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 9,
+      "returned_identifiers": [
+        "2609.14108",
+        "2507.17812",
+        "2506.19941",
+        "2103.09183",
+        "2004.09480",
+        "2003.08102",
+        "1904.12365",
+        "1605.00764",
+        "1201.2340"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 3,
+      "query": "find fulltext \"thermodynamic volume\" and fulltext \"fixed mass\" and fulltext \"isoperimetric\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22thermodynamic+volume%22+and+fulltext+%22fixed+mass%22+and+fulltext+%22isoperimetric%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 8,
+      "returned_identifiers": [
+        "2603.02276",
+        "2410.02375",
+        "2212.12713",
+        "1867457",
+        "2006.09385",
+        "1708.08654",
+        "1401.2586",
+        "1012.2888"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 4,
+      "query": "find fulltext \"angular momentum\" and fulltext \"thermodynamic volume\" and fulltext \"Penrose\" and date > 2026-09-11",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22angular+momentum%22+and+fulltext+%22thermodynamic+volume%22+and+fulltext+%22Penrose%22+and+date+%3E+2026-09-11&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 8,
+      "returned_identifiers": [
+        "2612.16204",
+        "2612.00142",
+        "2611.10942",
+        "2609.14108",
+        "2608.28850",
+        "2605.18371",
+        "2603.21258",
+        "2603.02295"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 5,
+      "query": "find fulltext \"thermovolumetric\" and fulltext \"black hole\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22thermovolumetric%22+and+fulltext+%22black+hole%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 0,
+      "returned_identifiers": []
+    },
+    {
+      "stage": "ordering",
+      "group": 6,
+      "query": "find fulltext \"thermodynamic volume\" and fulltext \"Myers-Perry\" and fulltext \"fixed mass\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22thermodynamic+volume%22+and+fulltext+%22Myers-Perry%22+and+fulltext+%22fixed+mass%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 6,
+      "returned_identifiers": [
+        "2611.24874",
+        "2108.09281",
+        "1912.07035",
+        "1708.08654",
+        "1401.2586",
+        "1012.2888"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 7,
+      "query": "find fulltext \"thermodynamic volume\" and fulltext \"asymptotically flat\" and fulltext \"spin ratio\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22thermodynamic+volume%22+and+fulltext+%22asymptotically+flat%22+and+fulltext+%22spin+ratio%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 0,
+      "returned_identifiers": []
+    },
+    {
+      "stage": "ordering",
+      "group": 8,
+      "query": "find fulltext \"Myers-Perry\" and fulltext \"thermodynamic volume\" and fulltext \"Casimir\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22Myers-Perry%22+and+fulltext+%22thermodynamic+volume%22+and+fulltext+%22Casimir%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 6,
+      "returned_identifiers": [
+        "2506.19941",
+        "2303.03147",
+        "2212.12685",
+        "2211.16904",
+        "1686007",
+        "1710.10011"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 9,
+      "query": "find fulltext \"thermodynamic volume\" and fulltext \"Myers-Perry\" and fulltext \"upper bound\" and fulltext \"isoperimetric\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22thermodynamic+volume%22+and+fulltext+%22Myers-Perry%22+and+fulltext+%22upper+bound%22+and+fulltext+%22isoperimetric%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 12,
+      "returned_identifiers": [
+        "2609.14108",
+        "2512.07825",
+        "2506.19941",
+        "1864484",
+        "1686007",
+        "1708.08654",
+        "1608.06147",
+        "1605.00764",
+        "1603.07267",
+        "1405.7665",
+        "1311.3053",
+        "1201.2340"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 10,
+      "query": "find fulltext \"thermodynamic volume\" and fulltext \"Myers-Perry\" and fulltext \"norm\" and fulltext \"entropy\" and fulltext \"angular momentum\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22thermodynamic+volume%22+and+fulltext+%22Myers-Perry%22+and+fulltext+%22norm%22+and+fulltext+%22entropy%22+and+fulltext+%22angular+momentum%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 7,
+      "returned_identifiers": [
+        "2606.30507",
+        "2309.16461",
+        "1864484",
+        "2010.11203",
+        "1912.07035",
+        "1705.05482",
+        "1408.4023"
+      ]
+    },
+    {
+      "stage": "ordering",
+      "group": 11,
+      "query": "find fulltext \"thermo-volumetric\" and fulltext \"black holes\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22thermo-volumetric%22+and+fulltext+%22black+holes%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 1,
+      "returned_identifiers": [
+        "2609.14108"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 1,
+      "query": "find fulltext \"Myers-Perry\" and fulltext \"majorization\" and fulltext \"entropy\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22Myers-Perry%22+and+fulltext+%22majorization%22+and+fulltext+%22entropy%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 0,
+      "returned_identifiers": []
+    },
+    {
+      "stage": "projection",
+      "group": 2,
+      "query": "find fulltext \"Myers-Perry\" and fulltext \"Schur-convex\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22Myers-Perry%22+and+fulltext+%22Schur-convex%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 0,
+      "returned_identifiers": []
+    },
+    {
+      "stage": "projection",
+      "group": 3,
+      "query": "find fulltext \"Myers-Perry\" and fulltext \"Schur concave\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22Myers-Perry%22+and+fulltext+%22Schur+concave%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 0,
+      "returned_identifiers": []
+    },
+    {
+      "stage": "projection",
+      "group": 4,
+      "query": "find fulltext \"Myers-Perry\" and fulltext \"fixed total angular momentum\" and fulltext \"horizon\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22Myers-Perry%22+and+fulltext+%22fixed+total+angular+momentum%22+and+fulltext+%22horizon%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 0,
+      "returned_identifiers": []
+    },
+    {
+      "stage": "projection",
+      "group": 5,
+      "query": "find fulltext \"Myers-Perry\" and fulltext \"quadratic Casimir\" and fulltext \"entropy\" and fulltext \"angular momenta\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22Myers-Perry%22+and+fulltext+%22quadratic+Casimir%22+and+fulltext+%22entropy%22+and+fulltext+%22angular+momenta%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 10,
+      "returned_identifiers": [
+        "3215272",
+        "2604.08653",
+        "2604.08679",
+        "2409.05964",
+        "2404.17030",
+        "2308.11686",
+        "1810.05434",
+        "1212.1959",
+        "1203.3561",
+        "1004.3537"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 6,
+      "query": "find fulltext \"Myers-Perry\" and fulltext \"sum of the squares\" and fulltext \"angular momenta\" and fulltext \"temperature\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22Myers-Perry%22+and+fulltext+%22sum+of+the+squares%22+and+fulltext+%22angular+momenta%22+and+fulltext+%22temperature%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 1,
+      "returned_identifiers": [
+        "1306434"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 7,
+      "query": "find fulltext \"Myers-Perry\" and fulltext \"rotation parameters\" and fulltext \"entropy\" and fulltext \"arithmetic-geometric\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22Myers-Perry%22+and+fulltext+%22rotation+parameters%22+and+fulltext+%22entropy%22+and+fulltext+%22arithmetic-geometric%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 1,
+      "returned_identifiers": [
+        "1608.06147"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 8,
+      "query": "find fulltext \"Myers-Perry\" and fulltext \"rotation parameters\" and fulltext \"entropy\" and fulltext \"AM-GM\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22Myers-Perry%22+and+fulltext+%22rotation+parameters%22+and+fulltext+%22entropy%22+and+fulltext+%22AM-GM%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 0,
+      "returned_identifiers": []
+    },
+    {
+      "stage": "projection",
+      "group": 9,
+      "query": "find fulltext \"Myers-Perry\" and fulltext \"rotation parameters\" and fulltext \"entropy\" and fulltext \"maximum entropy\" and fulltext \"fixed mass\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22Myers-Perry%22+and+fulltext+%22rotation+parameters%22+and+fulltext+%22entropy%22+and+fulltext+%22maximum+entropy%22+and+fulltext+%22fixed+mass%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 4,
+      "returned_identifiers": [
+        "1703094",
+        "1708.08654",
+        "hep-th/0701035",
+        "hep-th/0305247"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 10,
+      "query": "find fulltext \"Myers-Perry\" and fulltext \"norm of the angular momentum\" and fulltext \"entropy\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22Myers-Perry%22+and+fulltext+%22norm+of+the+angular+momentum%22+and+fulltext+%22entropy%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 0,
+      "returned_identifiers": []
+    },
+    {
+      "stage": "projection",
+      "group": 11,
+      "query": "find fulltext \"Myers-Perry\" and fulltext \"entropy\" and fulltext \"temperature\" and fulltext \"sum of squared\" and fulltext \"spins\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22Myers-Perry%22+and+fulltext+%22entropy%22+and+fulltext+%22temperature%22+and+fulltext+%22sum+of+squared%22+and+fulltext+%22spins%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 2,
+      "returned_identifiers": [
+        "2110.10723",
+        "gr-qc/0611136"
+      ]
+    },
+    {
+      "stage": "projection",
+      "group": 12,
+      "query": "find fulltext \"Myers-Perry\" and fulltext \"fixed angular momentum\" and fulltext \"minimum entropy\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22Myers-Perry%22+and+fulltext+%22fixed+angular+momentum%22+and+fulltext+%22minimum+entropy%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 0,
+      "returned_identifiers": []
+    },
+    {
+      "stage": "projection",
+      "group": 13,
+      "query": "find fulltext \"Myers-Perry\" and fulltext \"arithmetic mean\" and fulltext \"harmonic mean\" and fulltext \"horizon\"",
+      "url": "https://inspirehep.net/api/literature?q=find+fulltext+%22Myers-Perry%22+and+fulltext+%22arithmetic+mean%22+and+fulltext+%22harmonic+mean%22+and+fulltext+%22horizon%22&fields=titles%2Carxiv_eprints%2Cearliest_date&size=100&sort=mostrecent",
+      "total": 0,
+      "returned_identifiers": []
+    }
+  ]
+}

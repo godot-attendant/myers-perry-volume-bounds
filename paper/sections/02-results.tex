@@ -1,0 +1,73 @@
+\startpage{Which signs occur at fixed mass and spin norm?}\label{sec:results}
+
+Write $n=D-3$, $m=n+1$ and $N=\lfloor(D-1)/2\rfloor=k+1$. The rotation
+parameters $a_i$ are signed. The conserved momenta are $J_i=2Ma_i/m$.
+Fix $M>0$ and $\Jnorm=\sum_i J_i^2\ge0$, allowing the individual $J_i$ to vary.
+Use the dimensionless squared spin norm
+\begin{equation}\label{eq:w}
+ \mu=\LM^n,\qquad
+ w=\left(\frac{m}{2M}\right)^2\frac{\Jnorm}{\mu^{2/n}}
+   =\frac{\sum_i a_i^2}{\mu^{2/n}}.
+\end{equation}
+For comparison, the horizon-scaled variables are
+\begin{equation}\label{eq:variables}
+ x_i=(a_i/r)^2,\quad s=\sum_i x_i,\quad P=\prod_i(1+x_i),\quad
+ B(s)=1+\frac{s}{m},\quad g(s)=\frac{s}{B(s)}.
+\end{equation}
+Here $r$ is the outer horizon radius. In general $s$ varies at fixed $w$.
+
+\parthead{Thresholds.}
+For $n\ge3$ let $c=c_n$ be the unique positive root of
+\begin{equation}\label{eq:c}
+ (1+c)^2=B(c)^n .
+\end{equation}
+Set $\lvl=g(c)$. For odd $D=2k+3$, put $u=m$. For even $D=2k+4$,
+define $b=2(k+v)$, $a=b/v$, $S(v)=a+kb-k-1$ for $v\ge1$. In this
+parametrization $a,b$ are values of $1+x_i$. Let $v_*>1$ solve
+\begin{equation}\label{eq:upper}
+ (ab^k)^2=B(S(v))^{2k+1},\qquad U=S(v_*),\qquad u=g(U).
+\end{equation}
+Existence and uniqueness are proved in Sections~\ref{sec:single} and~\ref{sec:envelope}.
+
+\begin{theorem}[Conserved quantities]\label{thm:main}
+In the asymptotically flat vacuum Myers--Perry family with $D\ge6$,
+positive temperature and a positive outer horizon radius, $0<\lvl<u$.
+For each fixed $M>0$ and $\Jnorm\ge0$, the following existence tests hold.
+Each row quantifies independently over the spin components.
+\begin{center}
+\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textnormal{\textbf{A state exists with}}&\textnormal{\textbf{Exactly when}}\\
+\midrule
+$\LM<\LV$ & $\lvl<w$\\
+$\LM=\LV$ & $w=0$ or $\lvl\le w<u$\\
+$\LM>\LV$ & $0<w<u$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{theorem}
+Consequently, all three signs occur for $\lvl<w<u$.
+At $w=u$ every admissible state violates the proposed bound.
+In even dimensions the limiting equality here has $T=0$.
+In odd dimensions positive radius alone excludes equality at $w=u$.
+The proof in Section~\ref{sec:conserved} uses the corresponding thresholds
+at fixed $s$. In $D=4,5$ every admissible state satisfies $\LM\ge\LV$.
+
+\parthead{Meaning of the quantifiers.}
+States compared in different rows can have different individual angular
+momenta. For any one of these states the derivative defining $V$ keeps
+\emph{each} angular momentum fixed. Fixing only the norm
+would in general leave this derivative ambiguous.
+
+\parthead{Six dimensions.}
+Here $c=26+6\sqrt{21}$ and $U$ is the positive root of
+$U^3-244U^2-976U-960=0$. Thus $\lvl\simeq3.721717$ and $u\simeq3.936496$.
+At $\mu=8000$ and $\sum_i a_i^2=1536$ we have $w=96/25$.
+The three radii $r=3,4,5$ give $\LM>\LV$, $\LM=\LV$ and $\LM<\LV$,
+respectively. Both spins are nonzero in each case. Section~\ref{sec:six}
+gives the rotation parameters. Theorem~\ref{thm:inverse} in
+Section~\ref{sec:inverse} tests an arbitrary proposed $V$ directly.
+\leanline{\leanref{Physical}{41}{MP.Physical.Attains}\quad
+\leanref{Physical}{141}{MP.Physical.classification}\quad
+\leanref{Inverse}{98}{Spectrum.volume_iff}}

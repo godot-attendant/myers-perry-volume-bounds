@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Cite this release of the research note, Lean development and exact-arithmetic calculator."
+title: "Sharp mass-volume thresholds for Myers-Perry black holes"
+type: software
+authors:
+  - name: "godot-attendant"
+    website: "https://github.com/godot-attendant"
+version: "1.0.0"
+date-released: "2026-12-13"
+repository-code: "https://github.com/godot-attendant/myers-perry-volume-bounds"
+url: "https://github.com/godot-attendant/myers-perry-volume-bounds/releases/tag/v1.0.0"
+abstract: >-
+  This research note and Lean 4 formalization classify the ordering of the
+  mass and thermodynamic volume lengths of positive-temperature, asymptotically
+  flat Myers-Perry black holes. At fixed mass and angular momentum norm, an
+  algebraic test decides which volumes occur. The project includes an exact
+  calculator for rational data. OpenAI Codex assisted with the derivations,
+  proof development, checks and writing. The publishing account identifies
+  this release, which has not received independent peer review.
+keywords:
+  - "black hole thermodynamics"
+  - "Myers-Perry"
+  - "thermodynamic volume"
+  - "angular momentum"
+  - "Lean 4"
+  - "formal verification"

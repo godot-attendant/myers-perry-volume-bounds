@@ -1,0 +1,83 @@
+{
+  "date_utc": "2026-12-12",
+  "note": "Anonymous repository metadata and README counts overlap. Public code search required authentication and was not used. The web and literature entries are queries only.",
+  "github_repository_search": [
+    {
+      "query": "\"Myers-Perry\" language:Lean",
+      "count": 0
+    },
+    {
+      "query": "\"Kerr-AdS\" language:Lean",
+      "count": 0
+    },
+    {
+      "query": "\"Kerr\" language:Lean",
+      "count": 15
+    },
+    {
+      "query": "\"black hole thermodynamics\" language:Lean",
+      "count": 0
+    },
+    {
+      "query": "\"harmonic mean\" \"geometric mean\" language:Lean",
+      "count": 0
+    },
+    {
+      "query": "\"Myers-Perry\" in:readme language:Lean",
+      "count": 4
+    },
+    {
+      "query": "\"Kerr-AdS\" in:readme language:Lean",
+      "count": 0
+    },
+    {
+      "query": "\"thermodynamic volume\" in:readme language:Lean",
+      "count": 2
+    },
+    {
+      "query": "\"0910.0948\" in:readme language:Lean",
+      "count": 0
+    },
+    {
+      "query": "\"2609.14108\" in:readme",
+      "count": 0
+    },
+    {
+      "query": "\"thermo-volumetric\" \"Myers-Perry\" in:readme",
+      "count": 1
+    },
+    {
+      "query": "\"harmonic-geometric-arithmetic\" \"Lean\" in:readme",
+      "count": 2
+    }
+  ],
+  "web": [
+    "PhysLean Lean github community black hole Schwarzschild Kerr black hole thermodynamic volume Lean 4 formalization",
+    "site:physlean.com or site:physlean.github.io Kerr spacetime thermodynamics black hole rotating general relativity formalization",
+    "\"formalization\" \"Kerr\" Lean black hole thermodynamics theorem proving horizon AI physicist PhysLean",
+    "site:leanprover-community.github.io/mathlib4_docs \"harmonic mean\" geometric arithmetic product weighted inequalities Lean",
+    "site:github.com/leanprover-community/mathlib4 \"harmonic mean\" geometric arithmetic mean inequalities Mathlib.Analysis.MeanInequalities reciprocal sum",
+    "\"Lean 4\" \"harmonic mean\" \"geometric mean\" \"Mazé\" inequality theorem formalization mathematical inequalities Lean",
+    "site:github.com \"Kerr-AdS\" \"Lean 4\" volume thermodynamics formalize relativity spacetime",
+    "site:github.com \"thermodynamic volume\" Lean \"Kerr\" isoperimetric black hole proof",
+    "\"black hole thermodynamics\" formal proof assistant Isabelle Coq Lean \"pressure\" Kerr AdS",
+    "\"Lean 4\" \"Kerr\" \"formal verification\" spacetime relativity Schwarzschild symbolic Kerr GitHub",
+    "\"formalizing\" \"Kerr\" \"PhysLean\" exact Lean implementation Schwarzschild Kerr geometry black holes thermodynamics derivative gap formal proof",
+    "\"Kerr-Newman\" \"Lean 4\" black hole thermodynamics GitHub Lean proof declarations",
+    "site:github.com \"BlackHoleThermodynamics4D.lean\" trureturing",
+    "site:the-omega-institute.github.io \"Kerr-AdS\" thermodynamic volume \"Lean\" black hole horizon isoperimetric",
+    "site:leanprover-community.github.io/physlib/ \"Schwarzschild\" black hole spacetime general relativity Lean inequalties",
+    "\"0910.0948\" OR \"mia-15-02\" \"formalized\" Lean theorem proving geometric mean fixed arithmetic harmonic mean",
+    "\"weighted harmonic-geometric-arithmetic means\" \"Lean 4\" theorem prover Maze Wagner product bound",
+    "site:isa-afp.org arithmetic harmonic geometric means inequality product fixed means black hole Kerr formalization",
+    "site:github.com \"harm_mean_le_geom_mean\" \"Maze\" formalized arithmetic harmonic geometric means upper bound Lean proof"
+  ],
+  "literature": [
+    "Lean 4 Kerr black hole spacetime formalizing physicists Lean proofs Kerr metric derivative gap source repository PhysLean",
+    "\"Kerr\" \"formalization\" theorem prover Lean general relativity black hole formalized Schwarzschild horizon",
+    "\"Myers-Perry\" \"Lean 4\" \"formalisation\" asymptotically flat black holes Kerr AdS volume inequalities",
+    "\"Lean 4\" formal verification mathematical black hole thermodynamics Kerr Newman \"thermodynamic volume\" proof assistant formal physics",
+    "\"formalization\" \"theorem prover\" \"Kerr\" \"Lean\" Physlib formalizing physics PhysLean general relativity horizon",
+    "\"Lean\" \"arithmetic-geometric mean\" formalization harmonic mean reciprocal fixed product sharp constraints proofs"
+  ]
+}

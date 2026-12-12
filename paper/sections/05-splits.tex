@@ -1,0 +1,70 @@
+\startpage{Redistribution at fixed horizon-scaled total}\label{sec:splits}
+
+A \emph{split} of $s$ is a list of $N$ nonnegative $x_i$ summing to $s$.
+It is admissible if $\tau>0$. In this section $D\ge6$.
+We use $U=+\infty$ as shorthand in odd dimensions, so $s<U$ is then automatic.
+
+\begin{theorem}[Horizon-scaled total]\label{thm:total}
+For any fixed $s\ge0$ each row gives a necessary and sufficient condition
+for at least one admissible split with the specified sign.
+\begin{center}
+\renewcommand{\arraystretch}{1.17}
+\begin{tabular}{@{}ll@{}}
+\toprule
+\textnormal{\textbf{Attainable sign}} & \textnormal{\textbf{Condition on the total}}\\
+\midrule
+$\LM<\LV$ & $s>c_n$\\
+$\LM=\LV$ & $s=0$ or $c_n\le s<U$\\
+$\LM>\LV$ & $0<s<U$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{theorem}
+
+\parthead{The minimum.}
+The smallest product is $1+s$, by expanding $\prod_i(1+x_i)$.
+It is attained by placing all the spin on one axis. For $s>0$ this
+minimizer is unique up to permutation, since two positive entries give
+a strictly positive quadratic cross term. Proposition~\ref{prop:single}
+proves the first row and excludes any positive equality below $c_n$.
+
+\parthead{No gap between the products.}
+Let $x_j$ be a largest entry in an admissible split.
+For $0\le t\le1$, set $z_i=(1-t)x_i+ts\,\delta_{ij}$.
+This path runs from the original split to the one-axis minimizer.
+For $q(x)=x/(1+x)$, concavity gives the first bound below. The second uses
+$z_i\le x_i\le x_j$ when $i\ne j$ and is an equality for $i=j$.
+\begin{equation}\label{eq:concentrate}
+ q(z_i)-q(x_i)\le\frac{z_i-x_i}{(1+x_i)^2}
+                 \le\frac{z_i-x_i}{(1+x_j)^2}.
+\end{equation}
+The last terms sum to zero. Thus $\tau(z)\ge\tau(x)>0$. Every product
+between $1+s$ and the starting product occurs by continuity. This suffices
+even if the original parameter domain has several connected components.
+
+\parthead{Strictness.}
+Suppose $s>0$ and $P^2=B^n$. The equal split $y_i=s/N$ has
+$(1+s/N)^{2N}>B^n$ since $N<m$ and $2N\ge n$. Move a sufficiently short
+distance towards $y$ along the segment from $x$. Positivity of $\tau$
+persists, and concavity of $\sum_i\log(1+x_i)$ gives a strictly larger
+product. The far endpoint $y$ need not be admissible.
+
+\parthead{Odd dimensions.}
+When $D=2k+3$, the split $(0,s/k,\ldots,s/k)$ has
+\begin{equation}\label{eq:odd}
+ \tau=\frac{2k}{1+s/k}>0,\qquad
+ P^2=(1+s/k)^{2k}\ge (1+s/(2k+1))^{2k}=B^n .
+\end{equation}
+This proves Theorem~\ref{thm:total} for odd $D$. The even-dimensional
+case needs a strict upper bound for the product under the temperature
+constraint.
+
+\parthead{Why an inactive axis helps.}
+For $D=7$, $k=2$ and $c_4=15$. At $s=16$ the one-axis split has
+$P=17$, so $P^2=289<(21/5)^4$. Splitting the same total as $(0,8,8)$
+gives $P=81$ and $\tau=4/9$. The fully equal split $(16/3,16/3,16/3)$
+has $\tau=-20/19$, so its larger product is unavailable. This illustrates
+why temperature must enter the optimization.
+\leanline{\leanref{Distribution}{75}{canFail_iff}\quad
+\leanref{Redistribute}{78}{Allowed.between}\quad
+\leanref{Strict}{60}{strict_total}\quad \leanref{Phase}{102}{odd_phase}}

@@ -1,0 +1,55 @@
+\startpage{The six-dimensional window for two crossings}\label{sec:ratio}
+
+With $N=2$, write $q=u_1u_2\in[0,1/4]$ for the direction parameter.
+Let $U$ be the positive root in \eqref{eq:cubic}.
+
+\begin{theorem}[Two distinct positive-temperature equalities]\label{thm:ratio}
+In six dimensions the ray $x_i=u_i s$ has two distinct positive values
+of $s$ with $\Tpos$ and $\LM=\LV$ if and only if
+\begin{equation}\label{eq:qrange}
+ \boxed{\qquad \frac{U+3}{U^2}<q<\frac{109-13\sqrt{65}}{1024} .\qquad}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Set $y=\sqrt{1+s/4}>1$. Since $p=qs^2$ in \eqref{eq:D6},
+taking the positive square root in the equality test gives
+\begin{equation}\label{eq:qcurve}
+ q=f(y)=\frac{y^2-3y-3}{16(y-1)(y+1)^2},\qquad
+ f'(y)=\frac{y(-y^2+7y+4)}{16(y-1)^2(y+1)^3}.
+\end{equation}
+On this curve $p<s+3$ is equivalent to $(4+s)^3<64(4+2s)^2$,
+hence $s<U$. The function increases from $-\infty$ to its unique peak
+at $y_*=(7+\sqrt{65})/2$, which gives $s=110+14\sqrt{65}<U$.
+It then decreases to the excluded boundary value $(U+3)/U^2$.
+Substitution gives $f(y_*)=(109-13\sqrt{65})/1024$.
+A horizontal line meets both open branches exactly under
+\eqref{eq:qrange}. At the upper endpoint there is a single tangency.
+At the lower endpoint the second intersection has zero temperature.
+\end{proof}
+
+\parthead{An exact choice of direction.}
+Take $(x_1,x_2)=(485t/2,t)$, so $q=970/237169$.
+This lies between the endpoints, approximately $0.00408184$ and $0.00409243$.
+The margin $\Delta=P^2-B^3$ gives three rational tests.
+\begin{center}\small
+\begin{tabular}{@{}lllll@{}}
+\toprule
+$t$ & $s$ & $\tau$ & $\Delta$ & Ordering\\
+\midrule
+$1/2$ & $487/4$ & $57/163$ & $10470169/4096$ & $\LM>\LV$\\
+$9/10$ & $4383/20$ & $1029/16663$ & $-45898767/512000$ & $\LM<\LV$\\
+$1$ & $487/2$ & $4/487$ & $143153/512$ & $\LM>\LV$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\noindent\includegraphics[width=\linewidth]{figures/ray.pdf}
+\begingroup\small\color{calm}
+\captionof{figure}{Along the ray $(485t/2,t)$ the bound fails only inside
+the shaded interval. Both roots have $T>0$. Their labels are rounded from
+the brackets in \dataref{certificates}.}
+\label{fig:ray}
+\endgroup
+\leanline{\leanref{Ratio}{301}{Ratio.two_outer_iff}\quad
+\leanref{Reentry}{89}{physical_reentry}\quad
+\leanref{Reentry}{79}{three_tests}}

@@ -1,0 +1,63 @@
+\startpage{A product bound with a reciprocal constraint}\label{sec:means}
+
+Write $Y_i=1+x_i$. At fixed $s$ their sum is fixed, whereas positive
+temperature imposes a lower bound on $\sum_i Y_i^{-1}$. Ordinary
+arithmetic--geometric mean estimates ignore the latter constraint.
+The following one-sided bound belongs to the theory of sharp inequalities
+relating the harmonic, geometric and arithmetic means. Compare the
+equal-weight case of Maze and Wagner \cite[Theorem~1.2]{maze}.
+We give a direct proof to keep the strict endpoint explicit.
+
+\begin{lemma}\label{lem:product}
+Let $0<a\le b$, $k\ge1$, and let $Y_1,\ldots,Y_{k+1}>0$. If
+\begin{equation}\label{eq:means}
+ \sum_i Y_i=a+kb,\qquad
+ \sum_i Y_i^{-1}>\frac{1}{a}+\frac{k}{b},
+\end{equation}
+then $\prod_iY_i<ab^k$. The bound can be approached from below.
+\end{lemma}
+\begin{proof}
+Set $d=a/b$ and $z_i=Y_i/b$. Then $0<d\le1$,
+$\sum z_i=d+k$ and $\sum z_i^{-1}>d^{-1}+k$.
+We need to prove $\sum\log z_i<\log d$.
+
+If some $z_j<d$, use the nonnegative function $H(z)=z-1-\log z$.
+It is strictly decreasing on $(0,1]$, whence
+\begin{equation}\label{eq:smallentry}
+ d-1-\sum_i\log z_i=\sum_i H(z_i)\ge H(z_j)>H(d).
+\end{equation}
+This gives the claim immediately.
+
+We may now assume $z_i\ge d$ for all $i$. This forces $d<1$ since otherwise
+$\sum z_i^{-1}\le k+1$. Set
+\begin{equation}\label{eq:eta}
+ \eta=\frac{d-1-\log d}{d+d^{-1}-2}>0,\qquad
+ h(z)=(1-\eta)(z-1)-\eta(z^{-1}-1)-\log z .
+\end{equation}
+The numerator in $\eta$ is positive by strict concavity of $\log$.
+We have $h(d)=h(1)=0$, and
+\begin{equation}\label{eq:support}
+ h'(z)=\frac{(z-1)((1-\eta)z-\eta)}{z^2}.
+\end{equation}
+Rolle's theorem gives a zero $\xi$ of $h'$ in $(d,1)$.
+It satisfies $(1-\eta)\xi=\eta$, so $1-\eta>0$. The sign of $h'$
+is positive on $(d,\xi)$, negative on $(\xi,1)$ and positive beyond $1$.
+It follows that $h\ge0$ on $[d,\infty)$. Summing the resulting logarithmic
+bounds gives
+\begin{align*}
+ \sum_i\log z_i
+ &\le (1-\eta)(d-1)-\eta\left(\sum_i z_i^{-1}-k-1\right)\\
+ &< (1-\eta)(d-1)-\eta(d^{-1}-1)=\log d .
+\end{align*}
+Finally, take the list $(a-k\epsilon,b+\epsilon,\ldots,b+\epsilon)$ with
+$0<k\epsilon<a$. Its sum is unchanged. Its reciprocal sum has derivative
+$k[(a-k\epsilon)^{-2}-(b+\epsilon)^{-2}]>0$ for $\epsilon>0$.
+Its product tends to $ab^k$ as $\epsilon\downarrow0$.
+\end{proof}
+
+In the application $a>1$. The approximating entries therefore also exceed
+one for small enough $\epsilon$, so all squared spins remain nonnegative.
+\leanline{\leanref{Means}{34}{Means.support}\quad
+\leanref{Means}{104}{normalized_upper}\quad
+\leanref{Means}{138}{product_upper}\quad
+\leanref{Distribution}{128}{split_approach}}

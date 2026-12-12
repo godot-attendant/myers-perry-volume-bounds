@@ -1,0 +1,188 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "Myers-Perry volume bounds"
+  description: >-
+    Sharp signs of the mass-volume comparison, an inverse volume test,
+    endpoint inclusion, fixed-direction crossings and an entropy obstruction
+    for asymptotically flat Myers-Perry black holes.
+  authors:
+    - "godot-attendant (publishing account, assisted by OpenAI Codex)"
+  responsible_maintainers:
+    - "godot-attendant"
+  license: "NOASSERTION"
+
+repository:
+  role: "substantive-development"
+
+sources:
+  - title: "Sharp mass-volume thresholds for Myers-Perry black holes"
+    authors: ["godot-attendant"]
+    id: "https://github.com/godot-attendant/myers-perry-volume-bounds/blob/v1.0.0/paper/main.pdf"
+    type: "original-proof"
+    location: "Sections 1–15, with the verification scope in Section 16"
+    relationship: "formalizes"
+    author_endorsement: "n/a"
+    note: "Companion research note written alongside the Lean proofs. Historical priority is unverified."
+  - title: "On the Classical, Penrose, and Reverse Isoperimetric Inequalities in Black Holes: Insights From AdS to Flat Riemannian Backgrounds"
+    authors: ["Robert B. Mann", "Behnam Pourhassan", "Ali Dehghani"]
+    id: "https://arxiv.org/abs/2609.14108v1"
+    type: "article"
+    location: "Pages 11–12, equations (46)–(51), including the discussion after (50)"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "Source of the comparison. The one-spin example addresses the v1 claim."
+  - title: "The compressibility of rotating black holes in D-dimensions"
+    authors: ["Brian P. Dolan"]
+    id: "https://arxiv.org/abs/1308.5403v2"
+    type: "article"
+    location: "Equations (10)–(20), (30)–(37)"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "Physical equations of state and charge conventions."
+  - title: "A Note on the Weighted Harmonic-Geometric-Arithmetic Means Inequalities"
+    authors: ["Gérard Maze", "Urs Wagner"]
+    id: "https://arxiv.org/abs/0910.0948v2"
+    type: "article"
+    location: "Theorem 1.2"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "The product lemma proves a related one-sided equal-weight bound with a strict reciprocal constraint."
+  - title: "BlackHole/MyersPerry.lean"
+    authors: ["Naoki Takata"]
+    id: "https://github.com/nktkt/blackhole/blob/ae86a918803fed82f5235bccb3ed3b43e6489e00/BlackHole/MyersPerry.lean"
+    type: "Lean source"
+    location: "higher_dimensional_threshold, six_dimensional_counterexample, independent_spins_iff, pair_imbalance_iff"
+    relationship: "independently-proves"
+    author_endorsement: "not-contacted"
+    note: "Prior one-spin benchmark and pointwise comparison. Found during the final source search after the proofs were written. No code was imported."
+  - title: "The thermo-volumetric inequality fails for ultraspinning singly-rotating Myers-Perry black holes in D >= 6"
+    authors: ["Mitty autonomous research lab"]
+    id: "https://github.com/bendeguz06/mitty/blob/1943ed685d28cb5e31f646a2eed6ddda10b81029/problems/myers-perry-single-spin-thermo-volumetric-inequality/writeup.tex"
+    type: "Research note"
+    location: "Theorems A and B"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "Prior one-spin threshold and explicit example at a = 10."
+
+classification:
+  arxiv: ["gr-qc", "hep-th", "math-ph"]
+
+status:
+  scope: >-
+    Real-variable proofs start with the standard vacuum horizon, charge,
+    area and heat formulas. The pressure variation preserves entropy and
+    each spin component. The constrained comparison and volume results
+    quantify over states at fixed mass and sum of squared angular momenta,
+    with positive radius and temperature in spacetime dimension at least six.
+    The Lean sources contain 285 named theorems and lemmas.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: "MP.Physical.classification"
+      file: "MP/Physical.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.physical_counterexample"
+      file: "MP/Result.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.Adiabatic.thermodynamic_volume"
+      file: "MP/Volume.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.single_classification"
+      file: "MP/Classification.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.low_dimensions_all_spins"
+      file: "MP/Classification.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.odd_phase"
+      file: "MP/Phase.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.even_phase"
+      file: "MP/Phase.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.Spectrum.product_iff"
+      file: "MP/Range.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.Spectrum.volume_iff"
+      file: "MP/Inverse.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.Spectrum.volume_interval"
+      file: "MP/Interval.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.Spectrum.greatest_volume"
+      file: "MP/Endpoints.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.Spectrum.least_volume_iff"
+      file: "MP/Endpoints.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.Spectrum.exists_least_volume_iff"
+      file: "MP/Balance.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.Spectrum.angular_floor_iff"
+      file: "MP/Floor.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.six_exact"
+      file: "MP/Six.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.three_signs_six"
+      file: "MP/Triple.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.no_three_crossings"
+      file: "MP/Ray.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.Ratio.two_outer_iff"
+      file: "MP/Ratio.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+    - declaration: "MP.no_local_support_of_le"
+      file: "MP/Entropy.lean"
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex"]
+      framework: "Codex"
+      tool_setup: "Lean 4.36.0, Mathlib, Lake, leanchecker, Python, Matplotlib and LaTeX"
+      prompting_notes: "Research, develop an English note, formalize the results and publish an auditable version."
+  notes: >-
+    AI assistance included the literature search, problem selection, analysis,
+    Lean proofs, independent computational checks, drafting, review and packaging.
+
+fidelity:
+  divergences: >-
+    Einstein's equations, the geometric and thermodynamic input laws and
+    the smooth local pressure interpretation are outside the development.
+    The paper's optional majorization argument, the scalar inversion for a
+    positive open endpoint, the spin-ray norm derivative and the differential
+    Hessian check are paper arguments. The no-support theorem uses exact
+    finite variations in scaled variables. No dynamical stability result
+    or verified compilation of the Python calculator is claimed.
+
+review:
+  status: "self-assessed"
+  notes: "Separate AI-assisted checks were conducted. There has been no independent human peer review."
+
+alignment:
+  proof_map: "docs/proof-map.md"
+  audit: "Audit.lean"

@@ -1,0 +1,65 @@
+\startpage{The exact single-spin threshold}\label{sec:single}
+
+We recall the pointwise spin test \cite{takata} and the one-axis result
+\cite{takata,mitty} to fix notation. Cancelling the radial scale in \eqref{eq:lengths} gives
+\begin{equation}\label{eq:comparisons}
+ \LM\ge\LV \iff P^2\ge B^n,\qquad
+ \LV\ge\LA \iff P\le B^m,\qquad
+ \LM\ge\LA \iff P\ge1 .
+\end{equation}
+For example, $\LM^{n(n+2)}/\LV^{n(n+2)}=P^2/B^n$.
+Padding the $N$ factors $1+x_i$ with $m-N$ ones and taking their
+arithmetic mean gives $B$, proving the second bound. The third follows
+termwise. These two bounds therefore survive any failure of the first.
+
+\begin{proposition}[One nonzero rotation parameter]\label{prop:single}
+For $D=4,5$, the first comparison holds for every allowed spin vector.
+For $D\ge6$, a single squared spin $x$ satisfies it precisely for
+$0\le x\le c_n$. Equality occurs at $0$ and $c_n$. Every $x\ge0$ is
+admissible on this one-spin branch.
+\end{proposition}
+\begin{proof}
+On one axis $P=1+x$, $s=x$. The logarithmic margin has derivative
+\begin{equation}\label{eq:profile}
+ f_n(x)=2\log(1+x)-n\log B(x),\qquad
+ f'_n(x)=\frac{n+2-(n-2)x}{(1+x)(m+x)} .
+\end{equation}
+For $n\le2$ it increases from zero. For $n\ge3$ it increases to its
+maximum at $(n+2)/(n-2)$, decreases strictly thereafter and tends to
+$-\infty$. This proves \eqref{eq:c} has exactly one positive root, with
+\begin{equation}\label{eq:turn}
+ c_n>\frac{n+2}{n-2} .
+\end{equation}
+Moreover $\tau=n-2x/(1+x)>0$ for $n\ge3$. In these dimensions the left side of the one-spin horizon equation
+$\rho^n+a^2\rho^{n-2}=\mu$ increases strictly in $\rho>0$.
+
+To handle several axes, suppose every coordinate passes its one-spin test.
+Multiplying the tests gives
+\begin{equation}\label{eq:box}
+ P^2\ge\prod_i(1+x_i/m)^n\ge(1+s/m)^n .
+\end{equation}
+This proves the low-dimensional assertion and the sharper sufficient
+condition $\max_i x_i\le c_n$ in higher dimensions. The latter constant
+cannot be increased, by the one-axis case. For a strictly positive total
+the comparison is strict if every $x_i<c_n$, because at least one factor
+then passes strictly. This observation also controls entropy in
+Section~\ref{sec:entropy}.
+\end{proof}
+
+\parthead{Dependence on dimension.}
+At fixed $x>0$, $n\log(1+x/(n+1))$ increases strictly to $x$.
+Indeed its derivative in the continuous variable $n$ is positive by
+$\log(1+y)>y/(1+y)$ with $y=x/(n+1)$. Thus $c_n$ decreases strictly.
+A nonnegative $x$ passes every one-spin test exactly when $2\log(1+x)\ge x$.
+The derivative of the difference is $(1-x)/(1+x)$, so the cuts converge to
+the unique positive solution of $e^\alpha=(1+\alpha)^2$,
+\[
+  2.51286241725233 < \alpha < 2.51286241725234 .
+\]
+The enclosure follows by a rational Taylor remainder bound in
+\projectfile{scripts/certificates.py}{the companion script}. The limiting
+equation and convergence are formalized.
+\leanline{\leanref{Basic}{67}{volume_le_mass_iff}\quad
+\leanref{Classification}{36}{single_classification}\quad
+\leanref{Classification}{111}{IsCut.sharp_box}\quad
+\leanref{Dimension}{96}{limiting_cut}}

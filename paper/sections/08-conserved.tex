@@ -1,0 +1,74 @@
+\startpage{Passing to the conserved spin norm}\label{sec:conserved}
+
+The horizon radius changes under redistribution at fixed mass. By
+\eqref{eq:state}, $r/\LM=P^{-1/n}$, so the exact constraint and sign tests are
+\begin{equation}\label{eq:fixed}
+ w=\frac{s}{P^{2/n}},\qquad w^nP^2=s^n,\qquad
+ \operatorname{sgn}(\LM-\LV)=\operatorname{sgn}(g(s)-w)\quad(s>0).
+\end{equation}
+The function $g(s)=ms/(m+s)$ increases from $0$ onto $[0,m)$.
+When $s=0$ both lengths agree and $w=0$.
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+\emph{Failure.} If $\LM<\LV$ then $s>c$ by Theorem~\ref{thm:total}.
+Thus $w>g(s)>g(c)=\lvl$. Conversely the one-axis branch has
+\[
+ w_{\rm ax}(s)=\frac{s}{(1+s)^{2/n}},\qquad
+ w_{\rm ax}'(s)=\frac{1+(1-2/n)s}{(1+s)^{1+2/n}}>0 .
+\]
+It runs from zero to infinity, through $w_{\rm ax}(c)=\lvl$.
+It realizes failure for every $w>\lvl$, $\LM>\LV$ for
+$0<w<\lvl$ and equality for $w=0,\lvl$.
+
+\emph{The upper endpoint.} Every state with $\LM\ge\LV$ has $s<U$
+and $w\le g(s)<u$. Here $g(+\infty)=m$ denotes the limit.
+In particular $0<\lvl<u$. A nonstatic equality must additionally satisfy
+$s\ge c$, so $w\ge\lvl$. For the converse, if $\lvl\le w<u$, set
+\begin{equation}\label{eq:ginv}
+ s=g^{-1}(w)=\frac{mw}{m-w}\in[c,U).
+\end{equation}
+Theorem~\ref{thm:total} gives an admissible equality split at this $s$.
+Its norm is exactly $w$ by \eqref{eq:fixed}.
+
+\emph{Achieving strictness at the same norm.}
+Start at such a nonstatic equality. Section~\ref{sec:splits} gives an
+admissible list $y$ of the same total with $P(y)^2>B(s)^n$. By continuity,
+for $t>1$ sufficiently close to one, $ty$ is admissible and
+\begin{equation}\label{eq:tilt}
+ (1+ts)^2<B(ts)^n<[tB(s)]^n<P(ty)^2 .
+\end{equation}
+The first inequality uses $ts>c$, the second uses $B(ts)=tB(s)-(t-1)$.
+Concentrating $ty$ at fixed total $ts$ reaches an admissible split with
+$P^2=[tB(s)]^n$. This gives $\LM>\LV$ and preserves
+$w=ts/(tB(s))$. At $w=0$ the static solution is forced.
+
+\emph{Restoring physical units.}
+Given a split at the target $w$ and mass, set $r=(\mu/P)^{1/n}$ and
+$a_i=r\sqrt{x_i}$. Then $r^nP=\mu$ and
+$\sum_i(2Ma_i/m)^2=(2M/m)^2\mu^{2/n}w=\Jnorm$.
+Equation~\eqref{eq:outer} identifies the outer root and \eqref{eq:derivative}
+gives its thermodynamic volume. Conversely every state under consideration
+yields such a split. This proves all three equivalences.
+\end{proof}
+
+\parthead{Selected thresholds.}
+We round the enclosures in \dataref{certificates} and
+\dataref{conserved}. Both odd-dimensional rows are exact.
+\begin{center}
+\small\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$D$ & $c_n$ & $U$ & $\lvl$ & $u$\\
+\midrule
+6  & 53.495454 & 247.951863 & 3.721717 & 3.936496\\
+7  & 15        & $\infty$  & 3.750000 & 5\\
+8  & 9.178146  & 1934.011454 & 3.628169 & 5.981443\\
+9  & 7         & $\infty$  & 3.500000 & 7\\
+10 & 5.880868  & 11499.025656 & 3.389337 & 7.994438\\
+\bottomrule
+\end{tabular}
+\end{center}
+\leanline{\leanref{Angular}{124}{Angular.fail_iff}\quad
+\leanref{Signs}{55}{tight_iff}\quad
+\leanref{Signs}{87}{strict_from_tight}\quad
+\leanref{Physical}{92}{attainable_iff}}

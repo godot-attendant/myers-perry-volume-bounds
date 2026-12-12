@@ -1,0 +1,76 @@
+\startpage{Scope and verification}\label{sec:scope}
+
+\parthead{What the comparison settles.}
+For the positive-temperature flat Myers--Perry family,
+Theorems~\ref{thm:main} and~\ref{thm:total} specify when each sign is
+attainable under two different constraints. Theorem~\ref{thm:inverse}
+answers a stronger existence question at a prescribed volume.
+The counterexample of \cite{takata} in Section~\ref{sec:opening}
+contradicts the one-spin assertion following Eq.~(50) of \cite{mpd} v1
+while preserving both area inequalities. Our statements concern
+sets of equilibria. No physical process connecting the equilibria is assumed.
+
+\parthead{Relation to earlier results.}
+The one-axis classification is prior work \cite{takata,mitty}.
+The volume identity, large-spin limit, equal-split AM--GM bound and
+extremal horizon geometry have substantial precedents
+\cite{cgkp,alt,dolan,er,doukas,evh}. The strict upper product bound
+uses a classical means problem \cite{maze}. For rotating AdS black holes, Amo et al.\
+study area bounds at fixed individual angular momenta \cite{amo}.
+Bakhtiarizadeh studies bounds on angular momentum in terms of mass and
+volume \cite{bak}.
+We found no matching complete projection onto $(M,\Jnorm,V)$ in the
+\projectfile{docs/literature.md}{documented search}. The search cannot
+establish priority or rule out unpublished work.
+
+\parthead{Formal boundary.}
+The \projectfile{docs/proof-map.md}{proof map} connects the results to
+Lean~4.36.0 with a pinned version of Mathlib. The development has
+285 named lemmas and theorems in 36 modules, imported by
+\projectfile{MP.lean}{\texttt{MP.lean}}. The statements include the
+finite charge-preserving branch and pressure quotient,
+the outer-root test, the sign classifications, volume test, interval,
+endpoint criteria, two-crossing results and absence of local support.
+\projectfile{Audit.lean}{\texttt{Audit.lean}} lists the axioms used by
+each proof. The full report is
+\projectfile{docs/evidence/statements-and-axioms.txt}{available with the source}.
+
+The geometry and charge laws are inputs. We do not formalize Einstein's
+equations, the derivation of Hawking temperature, the local inverse
+function interpretation of pressure or dynamical stability. The doubly stochastic comparison in Section~\ref{sec:endpoints}, the
+derivative locating a positive open endpoint in Section~\ref{sec:limit},
+\eqref{eq:dlogw}, the Jacobian and \eqref{eq:curv} are paper calculations.
+The executable calculator and plots are outside the proof kernel.
+
+\parthead{Independent calculations.}
+The \projectfile{scripts/volume.py}{volume calculator} reduces the cap
+comparison to signs in a quadratic extension of the rationals. A second
+implementation uses the reciprocal pair $v,1/v$.
+The \projectfile{scripts/check_response.py}{charge calculation} solves the
+linearized fixed-charge equations in dimensional variables using rational
+arithmetic. It checks 130 signed-spin inputs in $D=4$ through $16$ and
+206 fixed-mass curvature directions at positive temperature. The
+\projectfile{docs/verification.md}{verification record} distinguishes
+these finite checks from the proofs over real variables.
+
+\parthead{A short replication.}
+From the \href{\project/tree/v1.0.0}{tagged source}, run the following
+with Python 3.10 or later. It uses only the standard library.
+\begin{center}
+\small\texttt{python scripts/volume.py --dimension 6 --mu 8000 --spin2 1536 --volume 3200000}
+\end{center}
+The inputs are $D,\mu,Q,\Vol$. The expected result is an admissible
+interior product with $r^2=16$, $s=96$ and $\LM=\LV$.
+To check the formalized results, the
+\projectfile{scripts/verify.py}{proof verifier} rebuilds every project
+module in a fresh directory, checks all named proofs and, with
+\texttt{--replay}, replays the imported declarations in an empty Lean
+kernel. The \projectfile{docs/evidence/verification.json}{build report}
+records the source hashes and the toolchain.
+
+\highlight{\small\textbf{Provenance and review.}
+The publishing account is \href{https://github.com/godot-attendant}{godot-attendant}.
+OpenAI Codex was used for the literature search, mathematical development,
+proof scripts, computational tests, figures, writing, review and release
+preparation. The checks include separate AI-assisted derivations.
+This preprint has not received independent human peer review.}

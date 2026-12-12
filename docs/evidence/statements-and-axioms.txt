@@ -1,0 +1,600 @@
+MP.Physical.classification {n k : ℕ} (hn : 3 ≤ n) (hd : n = 2 * k ∨ n = 2 * k + 1) :
+  ∃ c u,
+    MP.IsCut n c ∧
+      MP.Angular.upper n k u ∧
+        0 < MP.Angular.band n c ∧
+          MP.Angular.band n c < u ∧
+            ∀ (ω M Jsq : ℝ),
+              0 < ω →
+                0 < M →
+                  0 ≤ Jsq →
+                    have w := MP.Physical.index n ω M Jsq;
+                    (MP.Physical.Attains n k ω M Jsq Ordering.lt ↔ MP.Angular.band n c < w) ∧
+                      (MP.Physical.Attains n k ω M Jsq Ordering.gt ↔ 0 < w ∧ w < u) ∧
+                        (MP.Physical.Attains n k ω M Jsq Ordering.eq ↔ w = 0 ∨ MP.Angular.band n c ≤ w ∧ w < u)
+MP.Physical.attainable_iff {n k : ℕ} (hn : 0 < n) (hk : k ≤ n) {ω M Jsq : ℝ} (hω : 0 < ω) (hM : 0 < M) (hJ : 0 ≤ Jsq)
+  (o : Ordering) :
+  MP.Physical.Attains n k ω M Jsq o ↔
+    ∃ s x,
+      MP.Allowed n s x ∧
+        MP.Angular.fixed n s (MP.factor x) (MP.Physical.index n ω M Jsq) ∧
+          MP.Physical.relation o (MP.factor x ^ 2) (MP.boost n s ^ n)
+MP.Physical.response_iff.{u_1} {ι : Type u_1} [Fintype ι] (n : ℕ) (ω : ℝ) {r : ℝ} (hr : 0 < r) (j : ι → ℝ) (V : ℝ) :
+  MP.Physical.Response n ω r j V ↔ V = ω / (↑n + 2) * MP.volume n r (MP.factor (MP.squares j)) (MP.total (MP.squares j))
+MP.Angular.classification {n k : ℕ} (hn : 3 ≤ n) (hd : n = 2 * k ∨ n = 2 * k + 1) :
+  ∃ c u,
+    MP.IsCut n c ∧
+      MP.Angular.upper n k u ∧
+        0 < MP.Angular.band n c ∧
+          MP.Angular.band n c < u ∧
+            ∀ (w : ℝ),
+              0 ≤ w →
+                (MP.Angular.Fail n k w ↔ MP.Angular.band n c < w) ∧
+                  (MP.Angular.Strict n k w ↔ 0 < w ∧ w < u) ∧
+                    (MP.Angular.Tight n k w ↔ w = 0 ∨ MP.Angular.band n c ≤ w ∧ w < u)
+MP.Angular.fixed_iff_realized {n k : ℕ} (hn : 0 < n) (hk : k ≤ n) {s w μ : ℝ} (hμ : 0 < μ) (hw : 0 ≤ w)
+  (x : Option (Fin k) → ℝ) :
+  MP.Allowed n s x ∧ MP.Angular.fixed n s (MP.factor x) w ↔
+    ∃ r a,
+      0 < r ∧
+        (∀ (i : Option (Fin k)), MP.spin r (a i) = x i) ∧
+          MP.total x = s ∧
+            MP.Outer n x ∧
+              0 < MP.heat n x / (4 * Real.pi * r) ∧
+                MP.mass n r (MP.factor x) = μ ∧
+                  ∑ i, a i ^ 2 = w * MP.root n μ ^ 2 ∧
+                    (MP.volumeRadius n r (MP.factor x) s ≤ MP.root n μ ↔ MP.TV n (MP.factor x) s)
+MP.Angular.angular_norm.{u_1} {ι : Type u_1} [Fintype ι] (n : ℕ) {M : ℝ} (hM : 0 < M) (a : ι → ℝ) :
+  ((↑n + 1) / (2 * M)) ^ 2 * ∑ i, MP.Angular.momentum n M (a i) ^ 2 = ∑ i, a i ^ 2
+MP.Angular.six_conserved :
+  ∃ U,
+    U ^ 3 - 244 * U ^ 2 - 976 * U - 960 = 0 ∧
+      24795186270 / 100000000 < U ∧
+        U < 24795186271 / 100000000 ∧
+          ∀ (w : ℝ),
+            0 ≤ w →
+              (MP.Angular.Fail 3 1 w ↔ MP.Angular.band 3 (26 + 6 * √21) < w) ∧
+                (MP.Angular.Pass 3 1 w ↔ w < MP.Angular.band 3 U)
+MP.equal_mass_pair :
+  have x := MP.spinVector 1 MP.firstA;
+  have y := MP.spinVector (3 / 4) MP.secondA;
+  MP.mass 3 1 (MP.factor x) = 57 ∧
+    MP.mass 3 (3 / 4) (MP.factor y) = 57 ∧
+      ∑ i, MP.firstA i ^ 2 = 56 ∧
+        ∑ i, MP.secondA i ^ 2 = 56 ∧
+          MP.Outer 3 x ∧
+            MP.Outer 3 y ∧
+              0 < MP.heat 3 x ∧
+                0 < MP.heat 3 y ∧
+                  MP.volume 3 1 (MP.factor x) (MP.total x) = 855 ∧
+                    MP.volume 3 (3 / 4) (MP.factor y) (MP.total y) = 13281 / 16 ∧
+                      MP.volumeRadius 3 (3 / 4) (MP.factor y) (MP.total y) < MP.root 3 57 ∧
+                        MP.root 3 57 < MP.volumeRadius 3 1 (MP.factor x) (MP.total x)
+MP.volume_by_norm.{u_1} {ι : Type u_1} [Fintype ι] (n : ℕ) {r : ℝ} (hr : 0 < r) (a : ι → ℝ) :
+  have x := MP.spinVector r a;
+  MP.volume n r (MP.factor x) (MP.total x) = MP.mass n r (MP.factor x) * (r ^ 2 + (∑ i, a i ^ 2) / (↑n + 1))
+MP.Allowed.between {n k : ℕ} {s : ℝ} {x : Option (Fin k) → ℝ} (ha : MP.Allowed n s x) {b : ℝ} (hlo : (1 + s) ^ 2 ≤ b)
+  (hhi : b ≤ MP.factor x ^ 2) : ∃ y, MP.Allowed n s y ∧ MP.factor y ^ 2 = b
+MP.strict_total {n k : ℕ} (hk : k < n) (hd : n ≤ (k + 1) * 2) {s : ℝ} (hs : 0 < s) (h : MP.CanPass n k s) :
+  ∃ x, MP.Allowed n s x ∧ MP.boost n s ^ n < MP.factor x ^ 2
+MP.physical_counterexample (ω : ℝ) (hω : 0 < ω) :
+  have M := MP.Adiabatic.physicalMass 3 ω 1 MP.spins6 0;
+  have V := ω / 5 * 1105;
+  have A := ω * MP.area 3 1 (MP.factor (MP.squares MP.spins6));
+  have T := MP.heat 3 (MP.squares MP.spins6) / (4 * Real.pi * 1);
+  M = 4 * ω / (16 * Real.pi) * 65 ∧
+    A = ω * 65 ∧
+      T = 67 / (260 * Real.pi) ∧
+        0 < T ∧
+          0 < M ∧
+            0 < V ∧
+              0 < A ∧
+                MP.Outer 3 (MP.squares MP.spins6) ∧
+                  (∀ (ρ : ℝ), 0 < ρ → (ρ ^ 3 + 64 * ρ = 65 ↔ ρ = 1)) ∧
+                    (∀ᶠ (t : ℝ) in nhds 0,
+                        0 < MP.Adiabatic.rPath 3 1 MP.spins6 t ∧
+                          (∀ (i : Bool),
+                              0 < 1 - t * MP.Adiabatic.y (MP.spins6 i) t ^ 2 ∧
+                                MP.Adiabatic.charge (MP.Adiabatic.y (MP.spins6 i) t) t = MP.spins6 i) ∧
+                            ω *
+                                MP.Adiabatic.adsArea 3 (MP.Adiabatic.rPath 3 1 MP.spins6 t)
+                                  (fun i => MP.Adiabatic.y (MP.spins6 i) t) t =
+                              A) ∧
+                      Filter.Tendsto
+                          (fun t =>
+                            (MP.Adiabatic.physicalMass 3 ω 1 MP.spins6 t - M) /
+                              (MP.Adiabatic.pressure 3 1 MP.spins6 t - MP.Adiabatic.pressure 3 1 MP.spins6 0))
+                          (nhdsWithin 0 {0}ᶜ) (nhds V) ∧
+                        (A / ω) ^ 4⁻¹ < (16 * Real.pi * M / (4 * ω)) ^ 3⁻¹ ∧
+                          (16 * Real.pi * M / (4 * ω)) ^ 3⁻¹ < (5 * V / ω) ^ 5⁻¹
+MP.Adiabatic.thermodynamic_volume.{u_1} {ι : Type u_1} [Fintype ι] (n : ℕ) (ω : ℝ) {r : ℝ} (hr : 0 < r) (j : ι → ℝ) :
+  Filter.Tendsto
+    (fun t =>
+      (MP.Adiabatic.physicalMass n ω r j t - MP.Adiabatic.physicalMass n ω r j 0) /
+        (MP.Adiabatic.pressure n r j t - MP.Adiabatic.pressure n r j 0))
+    (nhdsWithin 0 {0}ᶜ) (nhds (ω / (↑n + 2) * MP.volume n r (MP.factor (MP.squares j)) (MP.total (MP.squares j))))
+MP.Adiabatic.outer_near_flat.{u_1} {ι : Type u_1} [Fintype ι] (n : ℕ) {j : ι → ℝ} (ht : 0 < MP.heat n (MP.squares j)) :
+  ∀ᶠ (t : ℝ) in nhds 0,
+    0 ≤ t →
+      ∀ (k : ℝ),
+        1 < k →
+          (1 + t) * MP.factor (MP.squares fun i => MP.Adiabatic.y (j i) t) <
+            (1 + t * k ^ 2) * MP.otherMass n (MP.squares fun i => MP.Adiabatic.y (j i) t) k
+MP.single_classification {n : ℕ} (hn : 3 ≤ n) :
+  ∃ c,
+    MP.IsCut n c ∧
+      ∀ (r a : ℝ),
+        0 < r →
+          have x := MP.spin r a;
+          0 < MP.temperature n r x ∧
+            (∀ (y : ℝ), 0 < y → (MP.radial n a y = MP.mass n r (1 + x) ↔ y = r)) ∧
+              MP.areaRadius n r (1 + x) ≤ MP.volumeRadius n r (1 + x) x ∧
+                (MP.volumeRadius n r (1 + x) x ≤ MP.massRadius n r (1 + x) ↔ x ≤ c)
+MP.low_dimensions_all_spins.{u_1} {ι : Type u_1} [Fintype ι] {n : ℕ} (hn : 1 ≤ n) (hu : n ≤ 2) {x : ι → ℝ}
+  (hx : ∀ (i : ι), 0 ≤ x i) : MP.TV n (MP.factor x) (MP.total x)
+MP.limiting_cut :
+  ∃ c,
+    1 < c ∧
+      Real.exp c = (1 + c) ^ 2 ∧
+        (∀ (x : ℝ), 0 ≤ x → ((∀ (n : ℕ), 3 ≤ n → MP.TV n (1 + x) x) ↔ x ≤ c)) ∧
+          ∀ (a : ℕ → ℝ), (∀ (n : ℕ), 3 ≤ n → MP.IsCut n (a n)) → Filter.Tendsto a Filter.atTop (nhds c)
+MP.IsCut.sharp_box.{u_2} (ι : Type u_2) [Fintype ι] [Nonempty ι] {n : ℕ} {c s : ℝ} (hn : 3 ≤ n) (hc : MP.IsCut n c) :
+  (∀ (x : ι → ℝ), (∀ (i : ι), 0 ≤ x i) → (∀ (i : ι), x i ≤ s) → MP.TV n (MP.factor x) (MP.total x)) ↔ s ≤ c
+MP.reverse_isoperimetric.{u_1} {ι : Type u_1} [Fintype ι] {n : ℕ} {x : ι → ℝ} (hc : Fintype.card ι ≤ n + 1)
+  (hx : ∀ (i : ι), 0 ≤ x i) : MP.RI n (MP.factor x) (MP.total x)
+MP.no_three_crossings.{u_1} {ι : Type u_1} [Fintype ι] {n : ℕ} {u : ι → ℝ} (hu : ∀ (i : ι), 0 ≤ u i)
+  (hs : MP.total u = 1) (hc : Fintype.card ι < n + 1) {x y z : ℝ} (hx : 0 < x) (hxy : x < y) (hyz : y < z)
+  (hl : MP.margin n u x ≤ 0) (hr : MP.margin n u z ≤ 0) : MP.margin n u y < 0
+MP.physical_reentry :
+  ∃ a b,
+    487 / 4 < a ∧
+      a < 4383 / 20 ∧
+        4383 / 20 < b ∧
+          b < 487 / 2 ∧
+            (∀ (s : ℝ),
+                0 < s →
+                  (MP.margin 3 MP.demoU s < 0 ↔ a < s ∧ s < b) ∧
+                    (MP.margin 3 MP.demoU s = 0 ↔ s = a ∨ s = b) ∧ (0 < MP.margin 3 MP.demoU s ↔ s < a ∨ b < s)) ∧
+              ∀ s ∈ Set.Icc a b, 0 < MP.heat 3 (MP.ray MP.demoU s) ∧ MP.Outer 3 (MP.ray MP.demoU s)
+MP.even_phase {k : ℕ} (hk : 1 ≤ k) :
+  ∃ c v,
+    MP.IsCut (2 * k + 1) c ∧
+      1 < v ∧
+        MP.Even.edge k v = 0 ∧
+          c < MP.Even.loadAt k v ∧
+            ∀ (s : ℝ),
+              0 ≤ s → (MP.CanFail (2 * k + 1) k s ↔ c < s) ∧ (MP.CanPass (2 * k + 1) k s ↔ s < MP.Even.loadAt k v)
+MP.odd_phase {k : ℕ} (hk : 2 ≤ k) :
+  ∃ c, MP.IsCut (2 * k) c ∧ ∀ (s : ℝ), 0 ≤ s → MP.CanPass (2 * k) k s ∧ (MP.CanFail (2 * k) k s ↔ c < s)
+MP.six_phase :
+  ∃ U,
+    24795186270 / 100000000 < U ∧
+      U < 24795186271 / 100000000 ∧
+        ∀ (s : ℝ), 0 ≤ s → (MP.CanFail 3 1 s ↔ 26 + 6 * √21 < s) ∧ (MP.CanPass 3 1 s ↔ s < U)
+MP.six_exact :
+  ∃! U,
+    0 < U ∧
+      U ^ 3 - 244 * U ^ 2 - 976 * U - 960 = 0 ∧
+        24795186270 / 100000000 < U ∧
+          U < 24795186271 / 100000000 ∧
+            ∀ (s : ℝ), 0 ≤ s → (MP.CanFail 3 1 s ↔ 26 + 6 * √21 < s) ∧ (MP.CanPass 3 1 s ↔ s < U)
+MP.six_two_axes {x y : ℝ} (hx : 0 ≤ x) (hy : 0 ≤ y) :
+  have f := fun i => if i = true then x else y;
+  have s := x + y;
+  have p := x * y;
+  (0 < MP.heat 3 f ↔ p < s + 3) ∧ (MP.TV 3 (MP.factor f) (MP.total f) ↔ (4 + s) ^ 3 ≤ 64 * (1 + s + p) ^ 2)
+MP.Allowed.realize {n k : ℕ} {s r : ℝ} {x : Option (Fin k) → ℝ} (h : MP.Allowed n s x) (hn : 0 < n) (hk : k ≤ n)
+  (hr : 0 < r) :
+  ∃ a,
+    (∀ (i : Option (Fin k)), MP.spin r (a i) = x i) ∧
+      MP.Outer n x ∧
+        0 < MP.heat n x / (4 * Real.pi * r) ∧
+          0 < MP.mass n r (MP.factor x) ∧
+            MP.areaRadius n r (MP.factor x) ≤ MP.massRadius n r (MP.factor x) ∧
+              MP.areaRadius n r (MP.factor x) ≤ MP.volumeRadius n r (MP.factor x) s ∧
+                (MP.volumeRadius n r (MP.factor x) s ≤ MP.massRadius n r (MP.factor x) ↔ MP.TV n (MP.factor x) s)
+MP.no_local_support.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {n : ℕ} (hn : 3 ≤ n) {r : ℝ} (hr : 0 < r)
+  {y : ι → ℝ} (ht : 0 < MP.heat n (MP.squares y)) (hv : ¬MP.TV n (MP.factor (MP.squares y)) (MP.total (MP.squares y)))
+  (p : ι → ℝ) :
+  ∃ i,
+    ∀ (ε : ℝ),
+      0 < ε →
+        ∃ t,
+          0 < |t| ∧
+            |t| < ε ∧
+              have z := MP.tilt y i t;
+              have s := MP.newRadius n r y i t;
+              0 < s ∧
+                0 < MP.heat n (MP.squares z) ∧
+                  MP.Outer n (MP.squares z) ∧
+                    MP.mass n s (MP.factor (MP.squares z)) = MP.mass n r (MP.factor (MP.squares y)) ∧
+                      MP.score p y r < MP.score p z s
+MP.no_local_support_of_le.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {n : ℕ} (hn : 3 ≤ n) {r : ℝ} (hr : 0 < r)
+  {y : ι → ℝ} (ht : 0 < MP.heat n (MP.squares y)) (hs : 0 < MP.total (MP.squares y))
+  (hv : MP.factor (MP.squares y) ^ 2 ≤ MP.boost n (MP.total (MP.squares y)) ^ n) (p : ι → ℝ) :
+  ∃ i,
+    ∀ (ε : ℝ),
+      0 < ε →
+        ∃ t,
+          0 < |t| ∧
+            |t| < ε ∧
+              have z := MP.tilt y i t;
+              have s := MP.newRadius n r y i t;
+              0 < s ∧
+                0 < MP.heat n (MP.squares z) ∧
+                  MP.Outer n (MP.squares z) ∧
+                    MP.mass n s (MP.factor (MP.squares z)) = MP.mass n r (MP.factor (MP.squares y)) ∧
+                      MP.score p y r < MP.score p z s
+MP.Spectrum.volume_iff {n k : ℕ} (hn : 3 ≤ n) (hd : n = 2 * k ∨ n = 2 * k + 1) {ω M Jsq : ℝ} (hω : 0 < ω) (hM : 0 < M)
+  (hJ : 0 ≤ Jsq) (V : ℝ) :
+  have R := MP.Spectrum.radiusSq n ω M Jsq V;
+  MP.Spectrum.AtVolume n k ω M Jsq V ↔
+    0 < R ∧ MP.Spectrum.Test n k (MP.Spectrum.normSq n M Jsq / R) (MP.Physical.reducedMass n ω M / √R ^ n)
+MP.Spectrum.product_iff {n k : ℕ} (hd : n = 2 * k ∨ n = 2 * k + 1) (hk : 1 ≤ k) {s : ℝ} (hs : 0 ≤ s) (p : ℝ) :
+  (∃ x, MP.Allowed n s x ∧ MP.factor x = p) ↔ MP.Spectrum.Test n k s p
+MP.six_radius_iff {r μ q : ℝ} (hr : 0 < r) (hμ : 0 < μ) (hq : 0 ≤ q) :
+  have p := r * (μ - r ^ 3 - q * r);
+  (∃ a, MP.SixState r μ q a) ↔ 0 ≤ p ∧ 4 * p ≤ q ^ 2 ∧ μ < 4 * r ^ 3 + 2 * q * r
+MP.three_signs_six :
+  MP.SixSample 3 10095 (331 / 2000) 3144000 ∧
+    MP.SixSample 4 7168 (71 / 125) 3200000 ∧
+      MP.SixSample 5 975 (393 / 400) 3272000 ∧
+        MP.root 5 3144000 < MP.root 3 8000 ∧ MP.root 5 3200000 = MP.root 3 8000 ∧ MP.root 3 8000 < MP.root 5 3272000
+MP.Spectrum.volume_interval {n k : ℕ} (hn : 3 ≤ n) (hd : n = 2 * k ∨ n = 2 * k + 1) {ω M Jsq : ℝ} (hω : 0 < ω)
+  (hM : 0 < M) (hJ : 0 ≤ Jsq) {U V W : ℝ} (hU : MP.Spectrum.AtVolume n k ω M Jsq U)
+  (hW : MP.Spectrum.AtVolume n k ω M Jsq W) (hl : U ≤ V) (hu : V ≤ W) : MP.Spectrum.AtVolume n k ω M Jsq V
+MP.Spectrum.greatest_radius {n : ℕ} (k : ℕ) (hn : 3 ≤ n) {μ Q : ℝ} (hμ : 0 < μ) (hQ : 0 ≤ Q) :
+  ∃ R,
+    0 < R ∧
+      MP.Spectrum.axisMass n Q R = μ ∧
+        MP.Allowed n (Q / R ^ 2) (MP.splitSpin k (1 + Q / R ^ 2) 1) ∧
+          MP.factor (MP.splitSpin k (1 + Q / R ^ 2) 1) = μ / R ^ n ∧ IsGreatest {r | MP.Spectrum.Fits n k μ Q r} R
+MP.Spectrum.AtVolume (n k : ℕ) (ω M Jsq V : ℝ) : Prop
+MP.Spectrum.Test (n k : ℕ) (s p : ℝ) : Prop
+MP.Spectrum.greatest_volume {n k : ℕ} (hn : 3 ≤ n) (hd : n = 2 * k ∨ n = 2 * k + 1) {ω M Jsq : ℝ} (hω : 0 < ω)
+  (hM : 0 < M) (hJ : 0 ≤ Jsq) :
+  ∃ r,
+    0 < r ∧
+      MP.Spectrum.axisMass n (MP.Spectrum.normSq n M Jsq) r = MP.Physical.reducedMass n ω M ∧
+        IsGreatest {V | MP.Spectrum.AtVolume n k ω M Jsq V} (MP.Spectrum.atRadius n ω M Jsq r)
+MP.Spectrum.least_volume_iff {n k : ℕ} (hn : 3 ≤ n) (hd : n = 2 * k ∨ n = 2 * k + 1) {ω M Jsq : ℝ} (hω : 0 < ω)
+  (hM : 0 < M) (hJ : 0 ≤ Jsq) (V : ℝ) :
+  IsLeast {W | MP.Spectrum.AtVolume n k ω M Jsq W} V ↔
+    ∃ r,
+      0 < r ∧
+        MP.Spectrum.excess n k (MP.Spectrum.normSq n M Jsq / r ^ 2) < 0 ∧
+          MP.Physical.reducedMass n ω M / r ^ n = MP.boost k (MP.Spectrum.normSq n M Jsq / r ^ 2) ^ (k + 1) ∧
+            V = MP.Spectrum.atRadius n ω M Jsq r
+MP.Spectrum.exists_least_volume_iff {n k : ℕ} (hn : 3 ≤ n) (hd : n = 2 * k ∨ n = 2 * k + 1) {ω M Jsq : ℝ} (hω : 0 < ω)
+  (hM : 0 < M) (hJ : 0 ≤ Jsq) :
+  (∃ V, IsLeast {W | MP.Spectrum.AtVolume n k ω M Jsq W} V) ↔
+    MP.Spectrum.normSq n M Jsq ^ n * MP.boost k (MP.Spectrum.balanceTotal n k) ^ (2 * (k + 1)) <
+      MP.Spectrum.balanceTotal n k ^ n * MP.Physical.reducedMass n ω M ^ 2
+MP.Spectrum.near_zero_iff {n k : ℕ} (hn : 3 ≤ n) (hd : n = 2 * k ∨ n = 2 * k + 1) {μ Q : ℝ} (hμ : 0 < μ) (hQ : 0 ≤ Q) :
+  MP.Spectrum.NearZero n k μ Q ↔ n = 2 * k ∧ μ ≤ (Q / ↑k) ^ k
+MP.Spectrum.angular_floor_lt {n k : ℕ} (hn : 0 < n) (hk : k ≤ n) {ω M Jsq V : ℝ} (hω : 0 < ω) (hM : 0 < M)
+  (hV : MP.Spectrum.AtVolume n k ω M Jsq V) : 4 * Real.pi * Jsq / ((↑n + 2) * M) < V
+MP.Spectrum.angular_floor_iff {n k : ℕ} (hn : 3 ≤ n) (hd : n = 2 * k ∨ n = 2 * k + 1) {ω M Jsq : ℝ} (hω : 0 < ω)
+  (hM : 0 < M) (hJ : 0 ≤ Jsq) :
+  IsGLB {V | MP.Spectrum.AtVolume n k ω M Jsq V} (4 * Real.pi * Jsq / ((↑n + 2) * M)) ↔
+    n = 2 * k ∧ ↑k ≤ MP.Physical.index n ω M Jsq
+MP.Ratio.two_positive_iff {U q : ℝ} (hU : 0 < U) (hu : U ^ 3 - 244 * U ^ 2 - 976 * U - 960 = 0) (hq : 0 ≤ q) :
+  (∃ s₁ s₂, s₁ < s₂ ∧ MP.Ratio.Roots q s₁ ∧ MP.Ratio.Roots q s₂) ↔ (U + 3) / U ^ 2 < q ∧ q < (109 - 13 * √65) / 1024
+MP.Ratio.two_outer_iff {U r u v : ℝ} (hU : 0 < U) (hp : U ^ 3 - 244 * U ^ 2 - 976 * U - 960 = 0) (hr : 0 < r)
+  (hu : 0 ≤ u) (hv : 0 ≤ v) (hsum : u + v = 1) :
+  (∃ s₁ s₂, s₁ < s₂ ∧ MP.Ratio.RayTie r u v s₁ ∧ MP.Ratio.RayTie r u v s₂) ↔
+    (U + 3) / U ^ 2 < u * v ∧ u * v < (109 - 13 * √65) / 1024
+MP.six_unit_slice {z w : ℝ} (hz : 0 < z) (hw : 2 ≤ w) :
+  (∃ a, MP.SixState z 1 w a) ↔ z ^ 3 + w * z ≤ 1 ∧ 1 < 4 * z ^ 3 + 2 * w * z
+MP.six_unit_order {z w : ℝ} {a : Bool → ℝ} (hz : 0 < z) (h : MP.SixState z 1 w a) :
+  have x := MP.spinVector z a;
+  have m := MP.massRadius 3 z (MP.factor x);
+  have v := MP.volumeRadius 3 z (MP.factor x) (MP.total x);
+  (v ≤ m ↔ z ^ 2 + w / 4 ≤ 1) ∧ (m ≤ v ↔ 1 ≤ z ^ 2 + w / 4)
+MP.no_return.{u_1} {ι : Type u_1} [Fintype ι] {n : ℕ} {u : ι → ℝ} (hu : ∀ (i : ι), 0 ≤ u i)
+  (hc : 2 * Fintype.card ι ≤ n) {x y : ℝ} (hx : 0 < x) (hxy : x < y) (hl : MP.margin n u x < 0) :
+  MP.margin n u y < MP.margin n u x
+MP.two_crossing_chart.{u_1} {ι : Type u_1} [Fintype ι] {n : ℕ} {u : ι → ℝ} (hu : ∀ (i : ι), 0 ≤ u i)
+  (hs : MP.total u = 1) (hc : Fintype.card ι < n + 1) {a b : ℝ} (ha : 0 < a) (hab : a < b) (h1 : MP.margin n u a = 0)
+  (h2 : MP.margin n u b = 0) (s : ℝ) (h : 0 < s) :
+  (MP.margin n u s < 0 ↔ a < s ∧ s < b) ∧ (MP.margin n u s = 0 ↔ s = a ∨ s = b) ∧ (0 < MP.margin n u s ↔ s < a ∨ b < s)
+MP.no_local_support_of_axis.{u_1} {ι : Type u_1} [Fintype ι] [DecidableEq ι] {n : ℕ} (hn : 3 ≤ n) {r : ℝ} (hr : 0 < r)
+  {y : ι → ℝ} (ht : 0 < MP.heat n (MP.squares y)) (hlarge : ∃ i, ↑n < (↑n - 2) * MP.squares y i) (p : ι → ℝ) :
+  ∃ i,
+    ∀ (ε : ℝ),
+      0 < ε →
+        ∃ t,
+          0 < |t| ∧
+            |t| < ε ∧
+              have z := MP.tilt y i t;
+              have s := MP.newRadius n r y i t;
+              0 < s ∧
+                0 < MP.heat n (MP.squares z) ∧
+                  MP.Outer n (MP.squares z) ∧
+                    MP.mass n s (MP.factor (MP.squares z)) = MP.mass n r (MP.factor (MP.squares y)) ∧
+                      MP.score p y r < MP.score p z s
+'MP.Angular.band_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.band_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.band_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.fixed.le_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.fixed.gt_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.axis_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.axis_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.fail_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.pass_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.pass_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.excess_lt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.balanceTotal_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.balanceLog_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.balance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.balance_mass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.exists_least_radius_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.exists_least_volume_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.boost_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.total_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.factor_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.root_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.volume_le_mass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.area_le_volume_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.area_le_mass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.one_add_total_le_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.reverse_isoperimetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.big_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.den_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.small_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.small_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.edge_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.load_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.load_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.load_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.load_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.represent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.boost_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.edge_eq_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.pass_at_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.den_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.edge_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.edge_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.edge_anti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.edge_one_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.edge_negative_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.edge_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.angular_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.fixed_iff_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.six_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.seven_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.nine_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.single_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.reversal_every_high_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.tensorize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.low_dimensions_all_spins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.IsCut.box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.IsCut.large_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.IsCut.sharp_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.IsCut.sharp_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.even_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.even_conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.odd_conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.six_conserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.drift_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.drift_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.ratio_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.ratio_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.ratio_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.binomial_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.ratio_lt_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.squares_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.tilt_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.factor_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.mass_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.heat_tilt_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.score_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.intercept_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.log_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.profile_dim_decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.cut_dim_decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.boosted_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.all_dimensions_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.asymptotic_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.asymptotic_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.limiting_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.split_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.split_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.split_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.heat_recip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.split_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Allowed.outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.single_allowed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.canFail_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.odd_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.even_product_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.split_approach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.even_pass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.smaller_of_slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.least_radius_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.radius_atRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.greatest_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.least_volume_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.violation_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.IsCut.large_axis_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.plane_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.plane_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.plane_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.no_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.score_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.no_local_support_of_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.no_local_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.no_local_support_of_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.atRadius_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.atRadius_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.angular_floor_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.glb_iff_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.norm_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.angular_floor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.log_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.outer_of_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.heat_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.heat_of_few_spins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.axisMass_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.axisMass_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.fits_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.dilute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.fits_upward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.radius_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.greatest_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.radiusSq_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.volume_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.norm_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.response_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.atVolume_iff_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.inverse_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.volume_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.disc_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.y_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.adjust_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.y_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.adjust_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.charge_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.rPath_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.adjust_prod_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.rPath_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.lambda_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.fixed_charges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.near_event' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.nonzero_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.near_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.odd_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.near_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Means.gap_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Means.gap_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Means.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Means.drop_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Means.normalized_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Means.product_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.even_small_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.canPass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.cap_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.distinct_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Even.six_upper_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.odd_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.even_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.six_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Physical.radius_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Physical.reduced_mass_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Physical.norm_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Physical.response_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Physical.attainable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Physical.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.offset_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.stretch_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.edge_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Spectrum.product_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.peak_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.peak_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.peak_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.curve_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.curve_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.rising' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.falling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.two_curve_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.endpoint_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.equality_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.load_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.load_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.point_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.parametrize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.endpoint_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.roots_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.peak_before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.two_positive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.radius_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.rayTie_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Ratio.two_outer_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.ray_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.ray_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.margin_as_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.ray_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.margin_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.deriv_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.secant_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.secant_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.secant_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.margin_mvt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.no_three_crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.no_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.concentrate_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.concentrate_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.concentrate_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.concentrate_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.heat_compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.concentrate_warm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Allowed.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.pass_on_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.margin_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.ray_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.ray_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.two_crossing_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.demoU_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.demoU_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.demo_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.three_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.physical_reentry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.spins6_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.physical_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.at_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.equality_position' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.pass_downward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.axis_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.tight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.strict_from_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Angular.strict_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Allowed.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.six_two_axes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.six_cubic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.six_cubic_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.six_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.heat_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.gain_mix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.strict_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.turn_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.profile_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.profile_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.profile_origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.slope_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.cont_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.profile_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.profile_down' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.profile_negative_far' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.low_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.exists_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.IsCut.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.IsCut.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.unique_positive_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.six_radius_identities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.six_axes_exist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.six_radius_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.six_sample_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.three_signs_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.spin_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.volume_by_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.first_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.second_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.equal_mass_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.six_unit_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.six_unit_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.correct_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.correct_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.mass_path_rewrite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.mass_path_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.mass_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.quotient_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.thermodynamic_volume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.Adiabatic.outer_near_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.single_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.six_dimensional_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MP.counterexample_in_physical_units' depends on axioms: [propext, Classical.choice, Quot.sound]

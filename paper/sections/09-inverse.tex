@@ -1,0 +1,69 @@
+\startpage{Can a specified volume occur?}\label{sec:inverse}
+
+The preceding sign test compares $V$ with one distinguished value.
+We now solve the inverse problem for arbitrary $V$. Throughout
+Sections~\ref{sec:inverse}--\ref{sec:limit}, assume $D\ge6$, $M>0$, $\Jnorm\ge0$,
+$r>0$ and $\Tpos$. Use the dimensional spin sum and a parity parameter
+\begin{equation}\label{eq:Q}
+ Q=\left(\frac{m}{2M}\right)^2\Jnorm=\sum_i a_i^2,\qquad
+ h=N-\frac n2=
+ \begin{cases}1& D\text{ odd},\\[1pt] 1/2& D\text{ even}.\end{cases}
+\end{equation}
+Substituting $Q=r^2 s$ into \eqref{eq:state} gives the known volume identity
+\cite{cgkp,dolan,alt}
+\begin{equation}\label{eq:affine}
+ \Vol=\mu\left(r^2+\frac{Q}{m}\right),\qquad
+ V=\frac{Ar}{n+2}+\frac{4\pi\Jnorm}{(n+2)M}.
+\end{equation}
+Thus prescribing $V$ fixes the radius. It also fixes the area, since
+$\Ar=\mu r$. A remaining issue is whether real spin components realize
+these data on a positive-temperature outer horizon.
+
+\begin{theorem}[Volume test]\label{thm:inverse}
+Given $M,\Jnorm,V$, compute $R=\Vol/\mu-Q/m$.
+The triple occurs in the family precisely when $R>0$ and the following
+test succeeds. Put
+\begin{equation}\label{eq:target}
+ s=Q/R,\qquad p=\mu/R^{n/2},\qquad s_0=N^2/h-N .
+\end{equation}
+Require $1+s\le p$ and one of the following upper bounds, according to $s$,
+\begin{equation}\label{eq:test}
+ \boxed{\quad
+   \begin{aligned}
+    p&\le (1+s/N)^N &&\text{if }s<s_0,\\
+    p&< a b^k       &&\text{if }s\ge s_0 .
+   \end{aligned}\quad}
+\end{equation}
+In the second case define
+\begin{equation}\label{eq:stretch}
+ d=\frac{h(s+N)-N^2}{2k},\qquad
+ v=1+d+\sqrt{d(2+d)},\qquad b=\frac{k+v}{h},\qquad a=\frac b v .
+\end{equation}
+\end{theorem}
+\begin{proof}
+By \eqref{eq:affine} the required values are $r=\sqrt R$, $P=p$.
+At fixed $s$ the minimum product is $1+s$. The temperature condition is
+$\sum_i(1+x_i)^{-1}>h$. The equal split maximizes $P$ by AM--GM
+\cite[Sec.~4.2.1]{cgkp} and is admissible exactly when $s<s_0$.
+
+If $s\ge s_0$ then $k(v-1)^2=2kdv$, $1<a\le b$,
+$a+kb=s+N$ and $1/a+k/b=h$.
+Lemma~\ref{lem:product} gives the strict upper bound and an approximating
+sequence. In either case the path \eqref{eq:concentrate} supplies every
+intermediate product. Taking $a_i=\sqrt{R x_i}$ realizes the requested
+charges, positive temperature and thermodynamic volume. This also covers
+$Q=0$, where $p=1$ is forced.
+\end{proof}
+
+\parthead{The test is existential.}
+In $D=7$, take $r^2=3$ and squared parameters
+$(3,5,21)$ or $(1,15,13)$. Both have $Q=29$ and
+$\prod_i(r^2+a_i^2)=1152$, so $\mu=384$ and $\Vol=16896/5$.
+The first split has $\tau=0$, whereas the second has $\tau=5/24$.
+The same aggregate numbers therefore pass the test even though one
+realization is excluded. The \projectfile{scripts/test_volume.py}{regression tests}
+include this example.
+\leanline{\leanref{Range}{28}{Spectrum.Test}\quad
+\leanref{Range}{105}{product_iff}\quad
+\leanref{Inverse}{29}{AtVolume}\quad
+\leanref{Inverse}{98}{volume_iff}}
